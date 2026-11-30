@@ -1,0 +1,375 @@
+{
+  "selection_sha256": "9b7dbe965106eeb8ba63fdbb3106570328dfdf71a36ecb48dee4063182cc3fba",
+  "seed": 20261130,
+  "stage": "formal",
+  "budgets_hours": [
+    2,
+    4,
+    8,
+    16,
+    24
+  ],
+  "repeats": 1,
+  "trials": [
+    {
+      "task": "iod-mode-separation",
+      "hours": 16,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "variable-star-vetting",
+      "hours": 4,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "iod-mode-separation",
+      "hours": 8,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "clinical-metadata-recovery",
+      "hours": 4,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "internal-tide-flux",
+      "hours": 2,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "eeg-erp-recovery",
+      "hours": 8,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "iod-mode-separation",
+      "hours": 2,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "variable-star-vetting",
+      "hours": 2,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "variable-star-vetting",
+      "hours": 24,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "clinical-metadata-recovery",
+      "hours": 16,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "eeg-erp-recovery",
+      "hours": 16,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "mri-harmonization",
+      "hours": 16,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "variable-star-vetting",
+      "hours": 16,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "clinical-metadata-recovery",
+      "hours": 24,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "internal-tide-flux",
+      "hours": 8,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "variable-star-vetting",
+      "hours": 24,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "variable-star-vetting",
+      "hours": 8,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "clinical-metadata-recovery",
+      "hours": 2,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "mri-harmonization",
+      "hours": 24,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "eeg-erp-recovery",
+      "hours": 24,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "iod-mode-separation",
+      "hours": 24,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "clinical-metadata-recovery",
+      "hours": 24,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "eeg-erp-recovery",
+      "hours": 2,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "iod-mode-separation",
+      "hours": 16,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "clinical-metadata-recovery",
+      "hours": 16,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "mri-harmonization",
+      "hours": 4,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "iod-mode-separation",
+      "hours": 4,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "internal-tide-flux",
+      "hours": 24,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "internal-tide-flux",
+      "hours": 8,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "clinical-metadata-recovery",
+      "hours": 8,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "variable-star-vetting",
+      "hours": 2,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "eeg-erp-recovery",
+      "hours": 4,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "variable-star-vetting",
+      "hours": 8,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "mri-harmonization",
+      "hours": 2,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "variable-star-vetting",
+      "hours": 4,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "mri-harmonization",
+      "hours": 8,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "eeg-erp-recovery",
+      "hours": 16,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "clinical-metadata-recovery",
+      "hours": 8,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "iod-mode-separation",
+      "hours": 8,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "eeg-erp-recovery",
+      "hours": 8,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "mri-harmonization",
+      "hours": 16,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "eeg-erp-recovery",
+      "hours": 4,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "iod-mode-separation",
+      "hours": 24,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "mri-harmonization",
+      "hours": 2,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "iod-mode-separation",
+      "hours": 4,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "eeg-erp-recovery",
+      "hours": 2,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "internal-tide-flux",
+      "hours": 4,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "internal-tide-flux",
+      "hours": 2,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "iod-mode-separation",
+      "hours": 2,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "internal-tide-flux",
+      "hours": 16,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "internal-tide-flux",
+      "hours": 4,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "internal-tide-flux",
+      "hours": 16,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "mri-harmonization",
+      "hours": 8,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "eeg-erp-recovery",
+      "hours": 24,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "clinical-metadata-recovery",
+      "hours": 4,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "clinical-metadata-recovery",
+      "hours": 2,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "mri-harmonization",
+      "hours": 4,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "variable-star-vetting",
+      "hours": 16,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "mri-harmonization",
+      "hours": 24,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "internal-tide-flux",
+      "hours": 24,
+      "condition": "native",
+      "repeat": 1
+    }
+  ]
+}

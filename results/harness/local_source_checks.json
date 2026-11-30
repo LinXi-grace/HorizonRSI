@@ -1,0 +1,15 @@
+{
+  "host": "Local arm64 Docker Desktop before server migration",
+  "image": "aisiuk/inspect-tool-support@sha256:fb045da8203aea656785c758f7147b003cfe21f213e9048a38be0a33242a5b3d",
+  "transport_bytes": {
+    "harbor/agent/trajectory.json": "b946ff143d91f5fe01aec761200a7c98fd1034dbe9be6365417bfef05bed41c2",
+    "harbor/agent/recording.cast": "1262afea57977f556fbede2d173af31e988c28c215694541ee580094e94d0001",
+    "workspace.tgz": "461c55e69051d7c64e8dff130f5a5aa4dc7f74d7e7337e75c47ad2af349eb7d9",
+    "api_usage.json": "f58386933e1ceda7c5a48484a91bcc2554f864710e69434aa3a62944bf6bcb0e"
+  },
+  "failures": [
+    "Initial fixture designated a prebuilt verifier image without baking test.sh. Native reward file was absent.",
+    "A local attempt to build a separate synthetic grading image stalled during image resolution. The final fixture uses Harbor uploads to an independent offline grading container.",
+    "A later local real-task transport attempt failed during daemon interruption, then incomplete offline Debian-package staging. Both failed before the model received any request."
+  ]
+}

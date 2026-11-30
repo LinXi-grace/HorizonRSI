@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "benchmark_commit": "50cbed2961c727f85e5af38b0e4fb6b00a28eff0",
+  "cohort_status": "Frozen scientific candidate IDs. Qualification is target-host specific; only repeated valid Harbor/OCI trials on the execution server count toward paid eligibility.",
+  "formal": [
+    "mri-harmonization",
+    "eeg-erp-recovery",
+    "clinical-metadata-recovery",
+    "variable-star-vetting",
+    "internal-tide-flux",
+    "iod-mode-separation"
+  ],
+  "pilot": [
+    "mri-harmonization",
+    "variable-star-vetting",
+    "iod-mode-separation"
+  ],
+  "qualified_for_paid": [],
+  "selection_basis": "Oracle performs fitting or numerical analysis from supplied measurements, lightweight CPU execution, varied scientific decisions. Pilot covers three broad domains. All six request 2 CPU and 0 GPUs; variable-star-vetting requests 2 GiB and the other five 4 GiB. Native TBS verifiers are unchanged.",
+  "screening_evidence": "results/oracle_screening.json",
+  "revision_history": [
+    {
+      "stage": "prepaid Oracle screening",
+      "previous_selection_sha256": "29971472a14099e8e9ea52e28b94a7abdf7205cef36611ab23706c112a670b20",
+      "replaced": "sparse-network-assimilation",
+      "replacement": "internal-tide-flux",
+      "reason": "Two 900-second reference probes reached the prespecified local cap. The alternate passed twice on original scientific tests with short observed runtime including evaluation of reserved deployments. No participant-model outcomes entered selection."
+    }
+  ],
+  "target_host": "reference-linux"
+}

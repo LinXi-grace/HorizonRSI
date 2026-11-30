@@ -1,0 +1,86 @@
+{
+  "server": "reference-linux",
+  "captured_at": "2026-11-30T07:48:10.762793+00:00",
+  "execution": "single-UID unprivileged Podman in transient mount/UTS/network/PID isolation configured by Podman; no system package or daemon",
+  "harbor_orchestration": false,
+  "dockerfile_image_build_complete": false,
+  "dockerfile_build_error": "chroot build: error setting supplemental groups list: operation not permitted",
+  "force_native_cgroup_limits": false,
+  "memory_policy": "RLIMIT_AS=4294967296 per process, inherited by children. Aggregate RSS/cgroup not capped.",
+  "affinity": [
+    0,
+    1
+  ],
+  "agent_base_image": "docker.io/library/python:3.12-slim-bookworm",
+  "image_id": "f4a31709c79ea38eafccf1234211e87d36625b5f9752d3df28319b43b48c0f23",
+  "image_digests": "[\"docker.io/library/python@sha256:1475c4f5b6bcb7d35e57661d6f5d7429ec4041275633c15f2b49350ac898276d\",\"docker.io/library/python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64\",\"localhost/python@sha256:1475c4f5b6bcb7d35e57661d6f5d7429ec4041275633c15f2b49350ac898276d\",\"localhost/python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64\"]",
+  "agent_verifier_env": "Separate containers with read-only path-injected task-specific Python wheels including each pinned declared requirement. Oracle sees only original public inputs and solution programs. Verifier reads original tests and outputs.",
+  "network_mode": "none",
+  "gpu": false,
+  "podman_static_artifact_sha256": "fb02d10525e924354c2992be5996218c24d3ffe45ca48803e4d1b19e2581e0d4",
+  "podman_version": "5.6.2",
+  "tbs_commit": "50cbed2961c727f85e5af38b0e4fb6b00a28eff0",
+  "granted_capabilities": "none",
+  "input_hashes": {
+    "environment/Dockerfile": "2f644238331820c9865822002a322fa4633958fbf51ef64655016d06c43dfb98",
+    "environment/data/metadata.json": "5d0ccb3831550460fd14a997558e11513d8d042fbe63fad89888d3538ed43ddc",
+    "environment/data/nino.csv": "e273465eeb175024899b85696c111134cbcbdbe3a1336d245078e810a3463f24",
+    "environment/data/sst_anomalies.npz": "c8182bd32dd7655f45bc8d09a865b44d02acb18225c371c5280ef4e09e5823c7",
+    "solution/oracle.py": "10358f8e634c0462e840970e986a8dd30b01bf26edf5c2277338de2923a4faa3",
+    "solution/solve.sh": "48f3298669e9b11aae0017fe1306adfdb9c0dc10aa32b7ec9cfcafad68a7d950",
+    "tests/Dockerfile": "ae66ecba0e2cff948134742c9423370b0959d8635f512d0bb8379c587912cc17",
+    "tests/gates.py": "6d2ccf9bb513b841d5a1e37a09d9b2246a1756a544aa285e3a6364095a605c8e",
+    "tests/generator.py": "8c8c97b9c83922b5cd50fa8a0b50fb3664eb6e015500fef17424c45459e2c55b",
+    "tests/test.sh": "18cd25071e692caba760efbbe31f5cc6da9dba8cd72afc702f39e6de44e22098",
+    "tests/test_outputs.py": "a090b89ba12195fd1b3d18367a845e91c92dbef8d099eeb182ba8efd6279426c"
+  },
+  "wheel_hashes": {
+    "iniconfig-2.3.1-py3-none-any.whl": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7",
+    "numpy-2.1.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "2312b2aa89e1f43ecea6da6ea9a810d06aae08321609d8dc0d0eda6d946a541b",
+    "packaging-26.4-py3-none-any.whl": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+    "pluggy-1.7.0-py3-none-any.whl": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec",
+    "pygments-2.21.0-py3-none-any.whl": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+    "pytest-8.4.1-py3-none-any.whl": "539c70ba6fcead8e78eebbf1115e8b589e7565830d7d006a8723f19ac8a0afb7",
+    "pytest_json_ctrf-0.3.5-py3-none-any.whl": "e82fd1d69be2f92385bc33540063e5ad7b17b36de67764c84f3ceb9815a895e9",
+    "scipy-1.14.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "8f9ea80f2e65bdaa0b7627fb00cbeb2daf163caa015e59b7516395fe3bd1e066"
+  },
+  "output_hashes": {
+    "iod_components.csv": "406a9dc160c6e7fc93b6215f6d99089ce8c153566f59c9d324ca5b850330eee6",
+    "iod_report.json": "17426e9484833cd59bc9f3e1645e267e68adae3fe50da01dc800957be6489a30"
+  },
+  "phases": {
+    "solve": {
+      "seconds": 23.30673295701854,
+      "script": "/solution/solve.sh",
+      "returncode": 0,
+      "cpus": [
+        0,
+        1
+      ],
+      "reward": null,
+      "log_sha256": "0ee2af727fa536f999ae03a10117227058a04474aeaeb11d6773a1511cae8e53"
+    },
+    "grade": {
+      "seconds": 2.036919542821124,
+      "script": "/tests/test.sh",
+      "returncode": 0,
+      "cpus": [
+        0,
+        1
+      ],
+      "reward": 1.0,
+      "log_sha256": "f91f29d92527c8bd82a028115c6bb9954f5a65d46fc4d51b53b34029275edf8d"
+    },
+    "grade-empty": {
+      "seconds": 2.1859926690813154,
+      "script": "/tests/test.sh",
+      "returncode": 0,
+      "cpus": [
+        0,
+        1
+      ],
+      "reward": 0.0,
+      "log_sha256": "ee86f9c718a1d16fff45a514d732747d63ec115486663391bc3ee6fcd0972f7e"
+    }
+  }
+}

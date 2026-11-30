@@ -1,0 +1,84 @@
+{
+  "selection_sha256": "9b7dbe965106eeb8ba63fdbb3106570328dfdf71a36ecb48dee4063182cc3fba",
+  "seed": 20261130,
+  "stage": "pilot",
+  "budgets_hours": [
+    2,
+    8
+  ],
+  "repeats": 1,
+  "trials": [
+    {
+      "task": "variable-star-vetting",
+      "hours": 2,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "mri-harmonization",
+      "hours": 8,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "variable-star-vetting",
+      "hours": 8,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "variable-star-vetting",
+      "hours": 8,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "mri-harmonization",
+      "hours": 2,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "iod-mode-separation",
+      "hours": 8,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "iod-mode-separation",
+      "hours": 8,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "iod-mode-separation",
+      "hours": 2,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "variable-star-vetting",
+      "hours": 2,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "mri-harmonization",
+      "hours": 2,
+      "condition": "native",
+      "repeat": 1
+    },
+    {
+      "task": "iod-mode-separation",
+      "hours": 2,
+      "condition": "horizonrsi",
+      "repeat": 1
+    },
+    {
+      "task": "mri-harmonization",
+      "hours": 8,
+      "condition": "native",
+      "repeat": 1
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "horizonrsi"
+version = "0.1.0"
+requires-python = ">=3.12"
+description = "Budget-aware independent scientific research trials on Harbor"
+
+[project.optional-dependencies]
+runtime = ["harbor==0.27.0"]
+analysis = ["matplotlib==3.10.8"]
+
+[project.scripts]
+horizonrsi = "horizonrsi.__main__:main"
+
+[tool.setuptools]
+packages = ["horizonrsi"]

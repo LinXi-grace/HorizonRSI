@@ -1,0 +1,490 @@
+{
+  "host": "reference-linux",
+  "backend": "Harbor 0.27.0 + isolated bwrap namespaces, curated guest roots, per-process RLIMIT_AS and CPU affinity",
+  "paid_requests": 0,
+  "synthetic": [
+    {
+      "run_id": "47882e43f9e24212beba0518acd68d37",
+      "agent": "terminus-2",
+      "score": null,
+      "rewards": null,
+      "actual_seconds": null,
+      "deliverable_status": "none",
+      "termination": "infrastructure_error",
+      "budget_seconds": 65,
+      "harbor_valid_reward": null,
+      "environment_setup_seconds": 0.022087,
+      "agent_setup_seconds": null,
+      "verification_seconds": null,
+      "workspace_snapshot": null,
+      "api_calls": 0,
+      "tool_calls": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cached_tokens": 0,
+      "context_compactions": null,
+      "reported_model_ids": null,
+      "system_fingerprints": null,
+      "provider_bound_violation": false,
+      "exception_type": "ProcessLookupError",
+      "timing": {},
+      "receipt": "$HOME/.cache/horizonrsi/synthetic-transport/47882e43f9e24212beba0518acd68d37/record.json",
+      "evidence_sha256": {
+        "record.json": "ab67ed07e1d262aabd724b4fb5b47aeeaa64c8dba1acc43a2cf89dc55b01d329"
+      }
+    },
+    {
+      "run_id": "edcc45002b69476cb764bf33b37083f2",
+      "agent": "terminus-2",
+      "score": null,
+      "rewards": null,
+      "actual_seconds": 0.7735772940795869,
+      "deliverable_status": "complete",
+      "termination": "infrastructure_error",
+      "budget_seconds": 65,
+      "harbor_valid_reward": null,
+      "environment_setup_seconds": 0.036995,
+      "agent_setup_seconds": 1.613778,
+      "verification_seconds": 0.073762,
+      "workspace_snapshot": "workspace.json",
+      "api_calls": 3,
+      "tool_calls": 3,
+      "input_tokens": 420,
+      "output_tokens": 90,
+      "cached_tokens": 60,
+      "context_compactions": 0,
+      "reported_model_ids": [
+        "synthetic-horizon-v1"
+      ],
+      "system_fingerprints": [
+        "fixture-fp-v1"
+      ],
+      "provider_bound_violation": false,
+      "exception_type": "RuntimeError",
+      "timing": {
+        "started_at_unix": 1796024160.2044795,
+        "deadline_unix": 1796024225.2044795,
+        "active_seconds": 0.7735772940795869,
+        "collection_boundary_ok": true,
+        "boundary_finished_at_unix": 1796024161.0664678,
+        "boundary_after_deadline_seconds": 0.0
+      },
+      "receipt": "$HOME/.cache/horizonrsi/synthetic-transport/edcc45002b69476cb764bf33b37083f2/record.json",
+      "evidence_sha256": {
+        "record.json": "0f28e1428a1ba957769d94651fc70c4c96d256ddc34f830dedb0da2193ffa7f3",
+        "harbor/agent/trajectory.json": "c3ca28436ef83572e383aaee177c8870f20ed7f6bb7daeaf21380f140de3f221",
+        "workspace.json": "661fd7007e878f360cf76715a0dd41d6efc826b63cb08528127d681fb10d5d74"
+      }
+    },
+    {
+      "run_id": "4cf30e5906274a26927ce55a9f966eaa",
+      "agent": "terminus-2",
+      "score": 1.0,
+      "rewards": {
+        "reward": 1.0
+      },
+      "actual_seconds": 0.8392982280347496,
+      "deliverable_status": "complete",
+      "termination": "normal",
+      "budget_seconds": 65,
+      "harbor_valid_reward": true,
+      "environment_setup_seconds": 0.038731,
+      "agent_setup_seconds": 1.585404,
+      "verification_seconds": 0.148553,
+      "workspace_snapshot": "workspace.json",
+      "api_calls": 3,
+      "tool_calls": 3,
+      "input_tokens": 420,
+      "output_tokens": 90,
+      "cached_tokens": 60,
+      "context_compactions": 0,
+      "reported_model_ids": [
+        "synthetic-horizon-v1"
+      ],
+      "system_fingerprints": [
+        "fixture-fp-v1"
+      ],
+      "provider_bound_violation": false,
+      "exception_type": null,
+      "timing": {
+        "started_at_unix": 1796024274.9735541,
+        "deadline_unix": 1796024339.9735541,
+        "active_seconds": 0.8392982280347496,
+        "collection_boundary_ok": true,
+        "boundary_finished_at_unix": 1796024275.8939822,
+        "boundary_after_deadline_seconds": 0.0
+      },
+      "receipt": "$HOME/.cache/horizonrsi/synthetic-transport/4cf30e5906274a26927ce55a9f966eaa/record.json",
+      "evidence_sha256": {
+        "record.json": "117a5dfea2fe85221f2d73a0192cbbc62560ca3507d2c209eabbe778ec585b2d",
+        "harbor/agent/trajectory.json": "9e306b79d416b1598a18d2483d3efdc55fb8d006e80be1b7155dd85ef92e5d10",
+        "harbor/verifier/reward.txt": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+        "workspace.json": "661fd7007e878f360cf76715a0dd41d6efc826b63cb08528127d681fb10d5d74"
+      }
+    }
+  ],
+  "iod_mock": [
+    {
+      "run_id": "053abdfee86740edaab6801198d862dc",
+      "agent": "terminus-2",
+      "score": null,
+      "rewards": null,
+      "actual_seconds": null,
+      "deliverable_status": "none",
+      "termination": "infrastructure_error",
+      "budget_seconds": 7200,
+      "harbor_valid_reward": null,
+      "environment_setup_seconds": 0.026137,
+      "agent_setup_seconds": null,
+      "verification_seconds": null,
+      "workspace_snapshot": null,
+      "api_calls": 0,
+      "tool_calls": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cached_tokens": 0,
+      "context_compactions": null,
+      "reported_model_ids": null,
+      "system_fingerprints": null,
+      "provider_bound_violation": false,
+      "exception_type": "ProcessLookupError",
+      "timing": {},
+      "receipt": "$HOME/.cache/horizonrsi/iod-transport/bee2d5bd5b9c4066b0bcea3a1bf5504a/pilot/053abdfee86740edaab6801198d862dc/record.json",
+      "evidence_sha256": {
+        "record.json": "1111dec06d9c2cea8498c5de01c4eb188021e6bc50323736aa32bed8c09e1682"
+      }
+    },
+    {
+      "run_id": "882a2a3cdaf3492e82444bc157695543",
+      "agent": "terminus-2",
+      "score": 0.0,
+      "rewards": {
+        "reward": 0.0
+      },
+      "actual_seconds": 0.7833473631180823,
+      "deliverable_status": "none",
+      "termination": "normal",
+      "budget_seconds": 7200,
+      "harbor_valid_reward": true,
+      "environment_setup_seconds": 0.03935,
+      "agent_setup_seconds": 1.562641,
+      "verification_seconds": 1.975919,
+      "workspace_snapshot": "workspace.json",
+      "api_calls": 3,
+      "tool_calls": 3,
+      "input_tokens": 420,
+      "output_tokens": 90,
+      "cached_tokens": 60,
+      "context_compactions": 0,
+      "reported_model_ids": [
+        "synthetic-horizon-v1"
+      ],
+      "system_fingerprints": [
+        "fixture-fp-v1"
+      ],
+      "provider_bound_violation": false,
+      "exception_type": null,
+      "timing": {
+        "started_at_unix": 1796024287.6481178,
+        "deadline_unix": 1796031487.6481178,
+        "active_seconds": 0.7833473631180823,
+        "collection_boundary_ok": true,
+        "boundary_finished_at_unix": 1796024288.5146458,
+        "boundary_after_deadline_seconds": 0.0
+      },
+      "receipt": "$HOME/.cache/horizonrsi/iod-transport/cd1ffc38246040a7812d599e4f560554/pilot/882a2a3cdaf3492e82444bc157695543/record.json",
+      "evidence_sha256": {
+        "record.json": "ed13d1fe8d2df779510b870e9f182716bb3945637b464e280f49e633e99c69c1",
+        "harbor/agent/trajectory.json": "6f010ddc85c57867f0bba1468dfe2744f3e50749cc2951f8402066537e3552fe",
+        "harbor/verifier/reward.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "workspace.json": "68bb0198b93822dd22b4b0f5c9f55c23de0c3ce773057d1de00fcfe84113bf22"
+      }
+    }
+  ],
+  "iod_controls": [
+    {
+      "run_id": "ef9b2e5a3d914fb1963b83a35a35bcd7",
+      "agent": "oracle",
+      "score": 1.0,
+      "rewards": {
+        "reward": 1.0
+      },
+      "actual_seconds": 20.52665569400415,
+      "deliverable_status": "complete",
+      "termination": "normal",
+      "budget_seconds": 7200,
+      "harbor_valid_reward": true,
+      "environment_setup_seconds": 0.040885,
+      "agent_setup_seconds": 8.9e-05,
+      "verification_seconds": 1.933663,
+      "workspace_snapshot": null,
+      "api_calls": 0,
+      "tool_calls": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cached_tokens": 0,
+      "context_compactions": null,
+      "reported_model_ids": null,
+      "system_fingerprints": null,
+      "provider_bound_violation": null,
+      "exception_type": null,
+      "timing": {
+        "started_at_unix": 1796024760.4907637,
+        "deadline_unix": 1796031960.4907637,
+        "active_seconds": 20.52665569400415,
+        "collection_boundary_ok": true,
+        "boundary_finished_at_unix": 1796024781.0174346,
+        "boundary_after_deadline_seconds": 0.0
+      },
+      "receipt": "$HOME/.cache/horizonrsi/iod-controls/ef9b2e5a3d914fb1963b83a35a35bcd7/record.json",
+      "evidence_sha256": {
+        "record.json": "a8565c3535128723436f6241eb2a9d53539a7ab5f0ae71bbf879a796cdcdd1e1",
+        "harbor/verifier/reward.txt": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+      }
+    },
+    {
+      "run_id": "775c5acf08d24e4599d29272d2d4e6e5",
+      "agent": "oracle",
+      "score": 1.0,
+      "rewards": {
+        "reward": 1.0
+      },
+      "actual_seconds": 20.56989801186137,
+      "deliverable_status": "complete",
+      "termination": "normal",
+      "budget_seconds": 7200,
+      "harbor_valid_reward": true,
+      "environment_setup_seconds": 0.04242,
+      "agent_setup_seconds": 8.9e-05,
+      "verification_seconds": 1.883247,
+      "workspace_snapshot": null,
+      "api_calls": 0,
+      "tool_calls": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cached_tokens": 0,
+      "context_compactions": null,
+      "reported_model_ids": null,
+      "system_fingerprints": null,
+      "provider_bound_violation": null,
+      "exception_type": null,
+      "timing": {
+        "started_at_unix": 1796024784.8954368,
+        "deadline_unix": 1796031984.8954368,
+        "active_seconds": 20.56989801186137,
+        "collection_boundary_ok": true,
+        "boundary_finished_at_unix": 1796024805.4653413,
+        "boundary_after_deadline_seconds": 0.0
+      },
+      "receipt": "$HOME/.cache/horizonrsi/iod-controls/775c5acf08d24e4599d29272d2d4e6e5/record.json",
+      "evidence_sha256": {
+        "record.json": "0058da7300959284f9bdb8f56d4c506072099c63b8b99da9ae48fec7f9e03998",
+        "harbor/verifier/reward.txt": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+      }
+    },
+    {
+      "run_id": "53112ed47c2549b0a3082749ca38b1c4",
+      "agent": "nop",
+      "score": 0.0,
+      "rewards": {
+        "reward": 0.0
+      },
+      "actual_seconds": 0.00020321598276495934,
+      "deliverable_status": "none",
+      "termination": "normal",
+      "budget_seconds": 7200,
+      "harbor_valid_reward": true,
+      "environment_setup_seconds": 0.042506,
+      "agent_setup_seconds": 9.2e-05,
+      "verification_seconds": 1.973264,
+      "workspace_snapshot": null,
+      "api_calls": 0,
+      "tool_calls": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cached_tokens": 0,
+      "context_compactions": null,
+      "reported_model_ids": null,
+      "system_fingerprints": null,
+      "provider_bound_violation": null,
+      "exception_type": null,
+      "timing": {
+        "started_at_unix": 1796024809.2860513,
+        "deadline_unix": 1796032009.2860513,
+        "active_seconds": 0.00020321598276495934,
+        "collection_boundary_ok": true,
+        "boundary_finished_at_unix": 1796024809.2862597,
+        "boundary_after_deadline_seconds": 0.0
+      },
+      "receipt": "$HOME/.cache/horizonrsi/iod-controls/53112ed47c2549b0a3082749ca38b1c4/record.json",
+      "evidence_sha256": {
+        "record.json": "5956159d0dbe9cbd9c6e0b70c7dce073decd08042a1dc5f9bf6a94d1a8e7aba8",
+        "harbor/verifier/reward.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    }
+  ],
+  "deadline_controls": [
+    {
+      "run_id": "6d86c26dbbcf459c80925d55642d3211",
+      "agent": "nop",
+      "score": 0.0,
+      "rewards": {
+        "reward": 0.0
+      },
+      "actual_seconds": 0.00013376702554523945,
+      "deliverable_status": "none",
+      "termination": "normal",
+      "budget_seconds": 12,
+      "harbor_valid_reward": true,
+      "environment_setup_seconds": 0.032851,
+      "agent_setup_seconds": 5.3e-05,
+      "verification_seconds": 0.119758,
+      "workspace_snapshot": null,
+      "api_calls": null,
+      "tool_calls": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "cached_tokens": null,
+      "context_compactions": null,
+      "reported_model_ids": null,
+      "system_fingerprints": null,
+      "provider_bound_violation": null,
+      "exception_type": null,
+      "timing": {
+        "started_at_unix": 1796024714.8715281,
+        "deadline_unix": 1796024726.8715281,
+        "active_seconds": 0.00013376702554523945,
+        "collection_boundary_ok": true,
+        "boundary_finished_at_unix": 1796024714.8716674,
+        "boundary_after_deadline_seconds": 0.0
+      },
+      "receipt": "$HOME/.cache/horizonrsi/cutoff-smoke/6d86c26dbbcf459c80925d55642d3211/record.json",
+      "evidence_sha256": {
+        "record.json": "6ec7892c2e3e63a6ed793b67cd69abbd545c1843a69adf4d0598af22ec1941c9",
+        "harbor/verifier/reward.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    },
+    {
+      "run_id": "cc96f1738b624f88b0d9b2e3aaa63b8f",
+      "agent": "oracle",
+      "score": 1.0,
+      "rewards": {
+        "reward": 1.0
+      },
+      "actual_seconds": 0.03910277900286019,
+      "deliverable_status": "complete",
+      "termination": "normal",
+      "budget_seconds": 12,
+      "harbor_valid_reward": true,
+      "environment_setup_seconds": 0.039486,
+      "agent_setup_seconds": 6.1e-05,
+      "verification_seconds": 0.136762,
+      "workspace_snapshot": null,
+      "api_calls": null,
+      "tool_calls": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "cached_tokens": null,
+      "context_compactions": null,
+      "reported_model_ids": null,
+      "system_fingerprints": null,
+      "provider_bound_violation": null,
+      "exception_type": null,
+      "timing": {
+        "started_at_unix": 1796024715.0981667,
+        "deadline_unix": 1796024727.0981667,
+        "active_seconds": 0.03910277900286019,
+        "collection_boundary_ok": true,
+        "boundary_finished_at_unix": 1796024715.1372774,
+        "boundary_after_deadline_seconds": 0.0
+      },
+      "receipt": "$HOME/.cache/horizonrsi/cutoff-smoke/cc96f1738b624f88b0d9b2e3aaa63b8f/record.json",
+      "evidence_sha256": {
+        "record.json": "66812c499f8026e00a544348819c2ff7637b4020c7f60e23dcaf0e16d8ee2446",
+        "harbor/verifier/reward.txt": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+      }
+    },
+    {
+      "run_id": "adcbc2842a4a41bd876ec439336bab99",
+      "agent": "smoke",
+      "score": 1.0,
+      "rewards": {
+        "reward": 1.0
+      },
+      "actual_seconds": 2.001145388931036,
+      "deliverable_status": "complete",
+      "termination": "timeout",
+      "budget_seconds": 2,
+      "harbor_valid_reward": true,
+      "environment_setup_seconds": 0.042456,
+      "agent_setup_seconds": 4.3e-05,
+      "verification_seconds": 0.530657,
+      "workspace_snapshot": "workspace.json",
+      "api_calls": null,
+      "tool_calls": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "cached_tokens": null,
+      "context_compactions": null,
+      "reported_model_ids": null,
+      "system_fingerprints": null,
+      "provider_bound_violation": null,
+      "exception_type": "AgentTimeoutError",
+      "timing": {
+        "started_at_unix": 1796024715.3813906,
+        "deadline_unix": 1796024717.3813906,
+        "active_seconds": 2.001145388931036,
+        "collection_boundary_ok": true,
+        "boundary_finished_at_unix": 1796024717.4631145,
+        "boundary_after_deadline_seconds": 0.08172392845153809
+      },
+      "receipt": "$HOME/.cache/horizonrsi/cutoff-smoke/adcbc2842a4a41bd876ec439336bab99/record.json",
+      "evidence_sha256": {
+        "record.json": "39af724155b054b0948fa9da037bd71a97fd20dbf4b4f8aa844a8b1c982e0b87",
+        "harbor/verifier/reward.txt": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+        "workspace.json": "4658a733eeda4fc4aba929f12d41148781e83be464153cf35a2522162c334399"
+      }
+    },
+    {
+      "run_id": "b70a3a36756447b5b972978b59a9c5c8",
+      "agent": "smoke",
+      "score": 1.0,
+      "rewards": {
+        "reward": 1.0
+      },
+      "actual_seconds": 0.032707768958061934,
+      "deliverable_status": "complete",
+      "termination": "normal",
+      "budget_seconds": 12,
+      "harbor_valid_reward": true,
+      "environment_setup_seconds": 0.068705,
+      "agent_setup_seconds": 8.9e-05,
+      "verification_seconds": 0.40714,
+      "workspace_snapshot": "workspace.json",
+      "api_calls": null,
+      "tool_calls": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "cached_tokens": null,
+      "context_compactions": null,
+      "reported_model_ids": null,
+      "system_fingerprints": null,
+      "provider_bound_violation": null,
+      "exception_type": null,
+      "timing": {
+        "started_at_unix": 1796024721.0477104,
+        "deadline_unix": 1796024733.0477104,
+        "active_seconds": 0.032707768958061934,
+        "collection_boundary_ok": true,
+        "boundary_finished_at_unix": 1796024721.7238472,
+        "boundary_after_deadline_seconds": 0.0
+      },
+      "receipt": "$HOME/.cache/horizonrsi/cutoff-smoke/b70a3a36756447b5b972978b59a9c5c8/record.json",
+      "evidence_sha256": {
+        "record.json": "e65d239553f4cfec4474d4aa3a1b3793804c1ebf662d0e4c590754ae0889f366",
+        "harbor/verifier/reward.txt": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+        "workspace.json": "4658a733eeda4fc4aba929f12d41148781e83be464153cf35a2522162c334399"
+      }
+    }
+  ]
+}

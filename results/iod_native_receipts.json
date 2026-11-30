@@ -1,0 +1,170 @@
+{
+  "task": "iod-mode-separation",
+  "tbs_commit": "50cbed2961c727f85e5af38b0e4fb6b00a28eff0",
+  "task_tree": "0cbb1721314403b0259dab29ca02101157142d0e",
+  "harbor_version": "0.27.0",
+  "architecture": "linux/arm64",
+  "agent_resources": {
+    "cpus": 2,
+    "memory_mb": 4096,
+    "gpus": 0,
+    "storage_mb": 4096,
+    "network_mode": "public"
+  },
+  "verifier_resources": {
+    "cpus": 2,
+    "memory_mb": 4096,
+    "gpus": 0,
+    "storage_mb": 4096,
+    "network_mode": "no-network"
+  },
+  "method": "Native Harbor Oracle and NOP; fixed per-environment Docker network as requested by each phase; stock task, verifiers, rewards and inputs.",
+  "runs": [
+    {
+      "job": "iod-native-localbase",
+      "trial": "iod-mode-separation__AG8Sep5",
+      "agent": "oracle",
+      "time_utc": "2026-11-30T06:22:01.539491Z",
+      "agent_setup_seconds": 5.1e-05,
+      "environment_setup_seconds": 1.919902,
+      "execution_seconds": 7.288789,
+      "verifier_phase_seconds": 0.00605,
+      "total_seconds": 11.250218,
+      "isolated_image_build_seconds": null,
+      "peak_memory_mb": null,
+      "peak_cpu_usage": null,
+      "reward_valid": false,
+      "rewards": null,
+      "exception": "network_mode='no-network' is not supported by EnvironmentType.DOCKER environment. Environment providers must enforce the requested network policy or reject the task.",
+      "result_sha256": "5d0f816925f31c4144dfe1563b7e80c225a4f3f8107cb0a4fd7b297e410ff400"
+    },
+    {
+      "job": "iod-native-localbase",
+      "trial": "iod-mode-separation__XwS4whb",
+      "agent": "oracle",
+      "time_utc": "2026-11-30T06:21:39.963342Z",
+      "agent_setup_seconds": 7.5e-05,
+      "environment_setup_seconds": 1.767134,
+      "execution_seconds": 7.372321,
+      "verifier_phase_seconds": 10.284351,
+      "total_seconds": 21.542521,
+      "isolated_image_build_seconds": null,
+      "peak_memory_mb": null,
+      "peak_cpu_usage": null,
+      "reward_valid": false,
+      "rewards": null,
+      "exception": "network_mode='no-network' is not supported by EnvironmentType.DOCKER environment. Environment providers must enforce the requested network policy or reject the task.",
+      "result_sha256": "bc2c716921d6828ff33545303f9e6eeef4ed81a574088833420436acdf06b616"
+    },
+    {
+      "job": "iod-static-r2",
+      "trial": "iod-mode-separation__SAgW6zY",
+      "agent": "oracle",
+      "time_utc": "2026-11-30T06:29:54.244881Z",
+      "agent_setup_seconds": 7.8e-05,
+      "environment_setup_seconds": 1.81403,
+      "execution_seconds": 7.169682,
+      "verifier_phase_seconds": 18.467698,
+      "total_seconds": 29.540654,
+      "isolated_image_build_seconds": null,
+      "peak_memory_mb": null,
+      "peak_cpu_usage": null,
+      "reward_valid": false,
+      "rewards": null,
+      "exception": "Offline Docker startup check found a non-loopback interface.",
+      "result_sha256": "03999a4f47fc81630e562ff7b21ca2e73260165aa934a99417b93359eb95e97b"
+    },
+    {
+      "job": "iod-static-r2",
+      "trial": "iod-mode-separation__zDjGUk6",
+      "agent": "oracle",
+      "time_utc": "2026-11-30T06:30:23.815490Z",
+      "agent_setup_seconds": 7.3e-05,
+      "environment_setup_seconds": 1.995538,
+      "execution_seconds": 7.440492,
+      "verifier_phase_seconds": 2.813434,
+      "total_seconds": 14.32755,
+      "isolated_image_build_seconds": null,
+      "peak_memory_mb": null,
+      "peak_cpu_usage": null,
+      "reward_valid": false,
+      "rewards": null,
+      "exception": "Offline Docker startup check found a non-loopback interface.",
+      "result_sha256": "37ebb3fe89e973f12e053b6bc734fab1003234f61070eec6b8579ef7d5f08808"
+    },
+    {
+      "job": "iod-official-checked",
+      "trial": "iod-mode-separation__ioGnrQf",
+      "agent": "oracle",
+      "time_utc": "2026-11-30T06:32:44.540541Z",
+      "agent_setup_seconds": 7e-05,
+      "environment_setup_seconds": 1.881097,
+      "execution_seconds": 7.179548,
+      "verifier_phase_seconds": 4.156217,
+      "total_seconds": 15.298978,
+      "isolated_image_build_seconds": null,
+      "peak_memory_mb": null,
+      "peak_cpu_usage": null,
+      "reward_valid": true,
+      "rewards": {
+        "reward": 1.0
+      },
+      "exception": null,
+      "result_sha256": "cdd986a95ac824cfea726ab19982ce9e3b937f41debe2753c29129194a6694fe"
+    },
+    {
+      "job": "iod-official-checked",
+      "trial": "iod-mode-separation__oEXi2as",
+      "agent": "oracle",
+      "time_utc": "2026-11-30T06:32:59.872799Z",
+      "agent_setup_seconds": 0.000117,
+      "environment_setup_seconds": 1.747485,
+      "execution_seconds": 7.637437,
+      "verifier_phase_seconds": 4.247662,
+      "total_seconds": 15.665186,
+      "isolated_image_build_seconds": null,
+      "peak_memory_mb": null,
+      "peak_cpu_usage": null,
+      "reward_valid": true,
+      "rewards": {
+        "reward": 1.0
+      },
+      "exception": null,
+      "result_sha256": "fa4416e49dcb4d6f37eb7a877d60b165667d2e83cd332602a79a9ca2f2abd86e"
+    },
+    {
+      "job": "iod-official-nop",
+      "trial": "iod-mode-separation__av6hi3N",
+      "agent": "nop",
+      "time_utc": "2026-11-30T06:33:17.576183Z",
+      "agent_setup_seconds": 6.7e-05,
+      "environment_setup_seconds": 1.635825,
+      "execution_seconds": 0.001152,
+      "verifier_phase_seconds": 3.834699,
+      "total_seconds": 7.654084,
+      "isolated_image_build_seconds": null,
+      "peak_memory_mb": null,
+      "peak_cpu_usage": null,
+      "reward_valid": true,
+      "rewards": {
+        "reward": 0.0
+      },
+      "exception": null,
+      "result_sha256": "e0d578149c6c66db80525fcf35d8b1d1f45bab3b9b305ac82d373ab33868f1c3"
+    }
+  ],
+  "oracle_and_verifier_inputs_sha256": {
+    "solution/oracle.py": "10358f8e634c0462e840970e986a8dd30b01bf26edf5c2277338de2923a4faa3",
+    "solution/solve.sh": "48f3298669e9b11aae0017fe1306adfdb9c0dc10aa32b7ec9cfcafad68a7d950",
+    "tests/Dockerfile": "ae66ecba0e2cff948134742c9423370b0959d8635f512d0bb8379c587912cc17",
+    "tests/gates.py": "6d2ccf9bb513b841d5a1e37a09d9b2246a1756a544aa285e3a6364095a605c8e",
+    "tests/generator.py": "8c8c97b9c83922b5cd50fa8a0b50fb3664eb6e015500fef17424c45459e2c55b",
+    "tests/test.sh": "18cd25071e692caba760efbbe31f5cc6da9dba8cd72afc702f39e6de44e22098",
+    "tests/test_outputs.py": "a090b89ba12195fd1b3d18367a845e91c92dbef8d099eeb182ba8efd6279426c"
+  },
+  "superseded_attempts": [
+    "An initial BuildKit run waited for registry/credential access before trial completion; terminated after the same source was validated with an anonymous local builder.",
+    "iod-native-localbase completed the scientific stage but the stock Harbor Docker backend rejected the separate verifier network.",
+    "iod-static-r2 used an overly strict interface probe: LinuxKit exposes inactive tunnel devices in native none networks. The final jobs verify the engine network mode and exactly one attached network named none."
+  ]
+}

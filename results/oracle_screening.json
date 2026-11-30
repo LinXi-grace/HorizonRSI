@@ -1,0 +1,366 @@
+{
+  "benchmark_commit": "50cbed2961c727f85e5af38b0e4fb6b00a28eff0",
+  "execution_host": "reference-linux",
+  "screen_workspace": "HorizonRSI_phase1_screen",
+  "target_native_trials": [],
+  "diagnostic_attempts": 34,
+  "priority_candidate_count": 15,
+  "shortlist": [
+    {
+      "task": "iod-mode-separation",
+      "formal_candidate": true,
+      "pilot_candidate": true,
+      "qualified_for_paid_on_target": false,
+      "oracle_s": [
+        20.609,
+        19.625
+      ],
+      "verifier_s": [
+        1.29,
+        1.248
+      ],
+      "diagnostic_rewards": [
+        1.0,
+        1.0
+      ],
+      "nop_rewards": [
+        0.0
+      ],
+      "oracle_peak_rss_kib": [
+        109464
+      ],
+      "target_native_harbor_reward": null,
+      "failures": 1,
+      "attempt_receipts": [
+        "diagnostics1/iod-mode-separation-oracle-1/receipt.json",
+        "diagnostics2/iod-mode-separation-oracle-1/receipt.json",
+        "diagnostics3/iod-mode-separation-nop-2/receipt.json",
+        "diagnostics3/iod-mode-separation-oracle-2/receipt.json"
+      ],
+      "static_reason": "Climate decomposition under nonstationary teleconnections; reference regresses from public fields. Added after first release."
+    },
+    {
+      "task": "sparse-network-assimilation",
+      "formal_candidate": false,
+      "pilot_candidate": false,
+      "qualified_for_paid_on_target": false,
+      "oracle_s": [],
+      "verifier_s": [],
+      "diagnostic_rewards": [],
+      "nop_rewards": [
+        0.0
+      ],
+      "oracle_peak_rss_kib": [],
+      "target_native_harbor_reward": null,
+      "failures": 3,
+      "attempt_receipts": [
+        "diagnostics1/sparse-network-assimilation-oracle-1/receipt.json",
+        "diagnostics2/sparse-network-assimilation-oracle-1/receipt.json",
+        "diagnostics3/sparse-network-assimilation-nop-2/receipt.json",
+        "diagnostics3/sparse-network-assimilation-oracle-2/receipt.json"
+      ],
+      "static_reason": "Jointly infer dynamics and sensor offsets from partial observations; reference optimizes on measurements with no precomputed final field."
+    },
+    {
+      "task": "internal-tide-flux",
+      "formal_candidate": true,
+      "pilot_candidate": false,
+      "qualified_for_paid_on_target": false,
+      "oracle_s": [
+        37.376,
+        36.892
+      ],
+      "verifier_s": [
+        140.952,
+        143.398
+      ],
+      "diagnostic_rewards": [
+        1.0,
+        1.0
+      ],
+      "nop_rewards": [
+        0.0
+      ],
+      "oracle_peak_rss_kib": [
+        536128,
+        535336
+      ],
+      "target_native_harbor_reward": null,
+      "failures": 4,
+      "attempt_receipts": [
+        "diagnostics5/internal-tide-flux-nop-1/receipt.json",
+        "diagnostics5/internal-tide-flux-oracle-1/receipt.json",
+        "diagnostics5/internal-tide-flux-oracle-2/receipt.json",
+        "diagnostics6/internal-tide-flux-nop-1/receipt.json",
+        "diagnostics6/internal-tide-flux-oracle-1/receipt.json",
+        "diagnostics6/internal-tide-flux-oracle-2/receipt.json",
+        "diagnostics7/internal-tide-flux-nop-1/receipt.json",
+        "diagnostics7/internal-tide-flux-oracle-1/receipt.json",
+        "diagnostics7/internal-tide-flux-oracle-2/receipt.json"
+      ],
+      "static_reason": "Harmonic and modal decomposition from sparse time series; solves a public case before tests run submitted code on new deployments."
+    },
+    {
+      "task": "masked-spherical-remap",
+      "formal_candidate": false,
+      "pilot_candidate": false,
+      "qualified_for_paid_on_target": false,
+      "oracle_s": [],
+      "verifier_s": [],
+      "diagnostic_rewards": [],
+      "nop_rewards": [],
+      "oracle_peak_rss_kib": [],
+      "target_native_harbor_reward": null,
+      "failures": 0,
+      "attempt_receipts": [],
+      "static_reason": "Numerical conservation and adaptive quadrature offer competing designs; reference implementation installed during solve, compute occurs at verification."
+    },
+    {
+      "task": "guided-wave-localization",
+      "formal_candidate": false,
+      "pilot_candidate": false,
+      "qualified_for_paid_on_target": false,
+      "oracle_s": [],
+      "verifier_s": [],
+      "diagnostic_rewards": [],
+      "nop_rewards": [],
+      "oracle_peak_rss_kib": [],
+      "target_native_harbor_reward": null,
+      "failures": 0,
+      "attempt_receipts": [],
+      "static_reason": "Infer physical source in heterogeneous conditions; inspect the training entry point and held-out execution before interpreting Oracle timing."
+    },
+    {
+      "task": "clinical-metadata-recovery",
+      "formal_candidate": true,
+      "pilot_candidate": false,
+      "qualified_for_paid_on_target": false,
+      "oracle_s": [
+        128.325,
+        127.106
+      ],
+      "verifier_s": [
+        2.636,
+        2.592
+      ],
+      "diagnostic_rewards": [
+        1.0,
+        1.0
+      ],
+      "nop_rewards": [
+        0.0
+      ],
+      "oracle_peak_rss_kib": [
+        287316
+      ],
+      "target_native_harbor_reward": null,
+      "failures": 1,
+      "attempt_receipts": [
+        "diagnostics1/clinical-metadata-recovery-oracle-1/receipt.json",
+        "diagnostics2/clinical-metadata-recovery-oracle-1/receipt.json",
+        "diagnostics3/clinical-metadata-recovery-nop-2/receipt.json",
+        "diagnostics3/clinical-metadata-recovery-oracle-2/receipt.json"
+      ],
+      "static_reason": "Recover specimen identities from independent noisy records; joins, assignment and downstream quality checks have interacting errors."
+    },
+    {
+      "task": "dapi-he-alignment",
+      "formal_candidate": false,
+      "pilot_candidate": false,
+      "qualified_for_paid_on_target": false,
+      "oracle_s": [],
+      "verifier_s": [],
+      "diagnostic_rewards": [],
+      "nop_rewards": [],
+      "oracle_peak_rss_kib": [],
+      "target_native_harbor_reward": null,
+      "failures": 0,
+      "attempt_receipts": [],
+      "static_reason": "Reference uses reserved registration transforms unavailable to participants; its timing cannot establish the cost of registration."
+    },
+    {
+      "task": "eeg-erp-recovery",
+      "formal_candidate": true,
+      "pilot_candidate": false,
+      "qualified_for_paid_on_target": false,
+      "oracle_s": [
+        24.088,
+        18.99
+      ],
+      "verifier_s": [
+        3.317,
+        3.14
+      ],
+      "diagnostic_rewards": [
+        1.0,
+        1.0
+      ],
+      "nop_rewards": [
+        0.0
+      ],
+      "oracle_peak_rss_kib": [
+        421828
+      ],
+      "target_native_harbor_reward": null,
+      "failures": 1,
+      "attempt_receipts": [
+        "diagnostics1/eeg-erp-recovery-oracle-1/receipt.json",
+        "diagnostics2/eeg-erp-recovery-oracle-1/receipt.json",
+        "diagnostics3/eeg-erp-recovery-nop-2/receipt.json",
+        "diagnostics3/eeg-erp-recovery-oracle-2/receipt.json"
+      ],
+      "static_reason": "Timing corrections and participant-level QC require deciding which signals are real; reference reads raw EEG and estimates waveforms."
+    },
+    {
+      "task": "mri-harmonization",
+      "formal_candidate": true,
+      "pilot_candidate": true,
+      "qualified_for_paid_on_target": false,
+      "oracle_s": [
+        3.838,
+        0.95
+      ],
+      "verifier_s": [
+        4.099,
+        3.638
+      ],
+      "diagnostic_rewards": [
+        1.0,
+        1.0
+      ],
+      "nop_rewards": [
+        0.0
+      ],
+      "oracle_peak_rss_kib": [
+        46892
+      ],
+      "target_native_harbor_reward": null,
+      "failures": 1,
+      "attempt_receipts": [
+        "diagnostics1/mri-harmonization-oracle-1/receipt.json",
+        "diagnostics2/mri-harmonization-oracle-1/receipt.json",
+        "diagnostics3/mri-harmonization-nop-2/receipt.json",
+        "diagnostics3/mri-harmonization-oracle-2/receipt.json"
+      ],
+      "static_reason": "Matched repeated subjects and scanner hierarchy; the Oracle fits an additive model on public training data."
+    },
+    {
+      "task": "traffic-flux-inversion",
+      "formal_candidate": false,
+      "pilot_candidate": false,
+      "qualified_for_paid_on_target": false,
+      "oracle_s": [],
+      "verifier_s": [],
+      "diagnostic_rewards": [],
+      "nop_rewards": [],
+      "oracle_peak_rss_kib": [],
+      "target_native_harbor_reward": null,
+      "failures": 0,
+      "attempt_receipts": [],
+      "static_reason": "Recover flux law from noisy observations; reference is copied during solve.sh. Measure hidden harness runtime before interpreting an Oracle pass."
+    },
+    {
+      "task": "symbolic-regression",
+      "formal_candidate": false,
+      "pilot_candidate": false,
+      "qualified_for_paid_on_target": false,
+      "oracle_s": [],
+      "verifier_s": [],
+      "diagnostic_rewards": [],
+      "nop_rewards": [],
+      "oracle_peak_rss_kib": [],
+      "target_native_harbor_reward": null,
+      "failures": 0,
+      "attempt_receipts": [],
+      "static_reason": "Symbolic extrapolation on held-out records; entry point copies a predictor, so a short Oracle is not evidence of cheap discovery."
+    },
+    {
+      "task": "rv-astrometry-fitting",
+      "formal_candidate": false,
+      "pilot_candidate": false,
+      "qualified_for_paid_on_target": false,
+      "oracle_s": [],
+      "verifier_s": [],
+      "diagnostic_rewards": [],
+      "nop_rewards": [],
+      "oracle_peak_rss_kib": [],
+      "target_native_harbor_reward": null,
+      "failures": 0,
+      "attempt_receipts": [],
+      "static_reason": "Joint multimodal orbital inference; author anticipates roughly 20 minutes at 4 CPU, requiring a full timing check."
+    },
+    {
+      "task": "tess-transit-vetting",
+      "formal_candidate": false,
+      "pilot_candidate": false,
+      "qualified_for_paid_on_target": false,
+      "oracle_s": [],
+      "verifier_s": [],
+      "diagnostic_rewards": [],
+      "nop_rewards": [],
+      "oracle_peak_rss_kib": [],
+      "target_native_harbor_reward": null,
+      "failures": 0,
+      "attempt_receipts": [],
+      "static_reason": "Orbital-period estimation and false-positive vetting on light curves with held-out packets; runtime of public packet omits verifier packets."
+    },
+    {
+      "task": "variable-star-vetting",
+      "formal_candidate": true,
+      "pilot_candidate": true,
+      "qualified_for_paid_on_target": false,
+      "oracle_s": [
+        118.399,
+        117.551
+      ],
+      "verifier_s": [
+        0.569,
+        0.579
+      ],
+      "diagnostic_rewards": [
+        1.0,
+        1.0
+      ],
+      "nop_rewards": [
+        0.0
+      ],
+      "oracle_peak_rss_kib": [
+        298580,
+        297708
+      ],
+      "target_native_harbor_reward": null,
+      "failures": 2,
+      "attempt_receipts": [
+        "diagnostics1/variable-star-vetting-oracle-1/receipt.json",
+        "diagnostics2/variable-star-vetting-oracle-1/receipt.json",
+        "diagnostics3/variable-star-vetting-nop-2/receipt.json",
+        "diagnostics3/variable-star-vetting-oracle-2/receipt.json",
+        "diagnostics4/variable-star-vetting-oracle-3/receipt.json"
+      ],
+      "static_reason": "Identify class and fundamental period despite aliases; the solver estimates features from the public time series."
+    },
+    {
+      "task": "exafs-shell-recovery",
+      "formal_candidate": false,
+      "pilot_candidate": false,
+      "qualified_for_paid_on_target": false,
+      "oracle_s": [],
+      "verifier_s": [],
+      "diagnostic_rewards": [],
+      "nop_rewards": [],
+      "oracle_peak_rss_kib": [],
+      "target_native_harbor_reward": null,
+      "failures": 0,
+      "attempt_receipts": [],
+      "static_reason": "Fit interacting shell parameters, selecting competing structural explanations. Requires 8 GiB, deferred on local Docker."
+    }
+  ],
+  "prior_mac_evidence": [
+    "results/iod_native_receipts.json",
+    "results/docker_screen_trials.json"
+  ],
+  "caveat": "Linux diagnostics use untouched Oracle and test scripts and submit only declared artifacts. Package versions, process-level address limits and verifier privilege differ from upstream containers. They estimate computational feasibility but do not confer paid eligibility.",
+  "target_harbor_offline_pilot_evidence": [
+    "results/server/mri_star_harbor_bwrap.json"
+  ]
+}

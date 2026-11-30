@@ -1,0 +1,16 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+  "kernel": "5.15.0-139-generic",
+  "cpu_arch": "x86_64",
+  "harbor_cli": "0.27.0",
+  "dependency_check": "No broken requirements found.",
+  "harbor_source_commit": "96c86af3bc6d7e92f21fc771d21273be4714c8e9",
+  "tbs_source_commit": "50cbed2961c727f85e5af38b0e4fb6b00a28eff0",
+  "tbs_tracked_worktree_clean": true,
+  "task_ids_matched_metadata": 96,
+  "grid_cells_passed": 60,
+  "engine": "project-private single-UID OCI diagnostic only",
+  "standard_docker_available": false,
+  "native_cgroup_enforcement": false
+}

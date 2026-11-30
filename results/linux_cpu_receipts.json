@@ -1,0 +1,1329 @@
+[
+  {
+    "task": "clinical-metadata-recovery",
+    "mode": "oracle",
+    "repeat": 1,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.005,
+    "oracle": {
+      "wall_s": 0.008,
+      "exit_code": 1,
+      "max_rss_kib": null
+    },
+    "artifacts": [],
+    "verifier": {
+      "wall_s": 0.007,
+      "exit_code": 1,
+      "max_rss_kib": null
+    },
+    "diagnostic_reward": null,
+    "native_harbor_reward": null,
+    "total_s": 0.021,
+    "diagnostic_batch": "diagnostics1",
+    "software": "bubblewrap 0.4.0 rejected startup flag; scientific interpreter did not execute",
+    "assertion_summary": null,
+    "execution_failure": "bwrap: Unknown option --clearenv",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics1/clinical-metadata-recovery-oracle-1/receipt.json"
+  },
+  {
+    "task": "eeg-erp-recovery",
+    "mode": "oracle",
+    "repeat": 1,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.014,
+    "oracle": {
+      "wall_s": 0.01,
+      "exit_code": 1,
+      "max_rss_kib": null
+    },
+    "artifacts": [],
+    "verifier": {
+      "wall_s": 0.005,
+      "exit_code": 1,
+      "max_rss_kib": null
+    },
+    "diagnostic_reward": null,
+    "native_harbor_reward": null,
+    "total_s": 0.03,
+    "diagnostic_batch": "diagnostics1",
+    "software": "bubblewrap 0.4.0 rejected startup flag; scientific interpreter did not execute",
+    "assertion_summary": null,
+    "execution_failure": "bwrap: Unknown option --clearenv",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics1/eeg-erp-recovery-oracle-1/receipt.json"
+  },
+  {
+    "task": "iod-mode-separation",
+    "mode": "oracle",
+    "repeat": 1,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.025,
+    "oracle": {
+      "wall_s": 0.009,
+      "exit_code": 1,
+      "max_rss_kib": null
+    },
+    "artifacts": [],
+    "verifier": {
+      "wall_s": 0.005,
+      "exit_code": 1,
+      "max_rss_kib": null
+    },
+    "diagnostic_reward": null,
+    "native_harbor_reward": null,
+    "total_s": 0.039,
+    "diagnostic_batch": "diagnostics1",
+    "software": "bubblewrap 0.4.0 rejected startup flag; scientific interpreter did not execute",
+    "assertion_summary": null,
+    "execution_failure": "bwrap: Unknown option --clearenv",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics1/iod-mode-separation-oracle-1/receipt.json"
+  },
+  {
+    "task": "mri-harmonization",
+    "mode": "oracle",
+    "repeat": 1,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.029,
+    "oracle": {
+      "wall_s": 0.011,
+      "exit_code": 1,
+      "max_rss_kib": null
+    },
+    "artifacts": [],
+    "verifier": {
+      "wall_s": 0.006,
+      "exit_code": 1,
+      "max_rss_kib": null
+    },
+    "diagnostic_reward": null,
+    "native_harbor_reward": null,
+    "total_s": 0.046,
+    "diagnostic_batch": "diagnostics1",
+    "software": "bubblewrap 0.4.0 rejected startup flag; scientific interpreter did not execute",
+    "assertion_summary": null,
+    "execution_failure": "bwrap: Unknown option --clearenv",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics1/mri-harmonization-oracle-1/receipt.json"
+  },
+  {
+    "task": "sparse-network-assimilation",
+    "mode": "oracle",
+    "repeat": 1,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.005,
+    "oracle": {
+      "wall_s": 0.006,
+      "exit_code": 1,
+      "max_rss_kib": null
+    },
+    "artifacts": [],
+    "verifier": {
+      "wall_s": 0.007,
+      "exit_code": 1,
+      "max_rss_kib": null
+    },
+    "diagnostic_reward": null,
+    "native_harbor_reward": null,
+    "total_s": 0.019,
+    "diagnostic_batch": "diagnostics1",
+    "software": "bubblewrap 0.4.0 rejected startup flag; scientific interpreter did not execute",
+    "assertion_summary": null,
+    "execution_failure": "bwrap: Unknown option --clearenv",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics1/sparse-network-assimilation-oracle-1/receipt.json"
+  },
+  {
+    "task": "variable-star-vetting",
+    "mode": "oracle",
+    "repeat": 1,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 2048,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.006,
+    "oracle": {
+      "wall_s": 0.006,
+      "exit_code": 1,
+      "max_rss_kib": null
+    },
+    "artifacts": [],
+    "verifier": {
+      "wall_s": 0.005,
+      "exit_code": 1,
+      "max_rss_kib": null
+    },
+    "diagnostic_reward": null,
+    "native_harbor_reward": null,
+    "total_s": 0.018,
+    "diagnostic_batch": "diagnostics1",
+    "software": "bubblewrap 0.4.0 rejected startup flag; scientific interpreter did not execute",
+    "assertion_summary": null,
+    "execution_failure": "bwrap: Unknown option --clearenv",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics1/variable-star-vetting-oracle-1/receipt.json"
+  },
+  {
+    "task": "clinical-metadata-recovery",
+    "mode": "oracle",
+    "repeat": 1,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.025,
+    "oracle": {
+      "wall_s": 128.325,
+      "exit_code": 0,
+      "max_rss_kib": null
+    },
+    "artifacts": [
+      {
+        "path": "/root/results/recovered_metadata.tsv",
+        "bytes": 18367,
+        "sha256": "41e92085c95f815a7c5b92fde15b0750f18faeaaaf5fa5347649446aa777b48d"
+      }
+    ],
+    "verifier": {
+      "wall_s": 2.636,
+      "exit_code": 0,
+      "max_rss_kib": null
+    },
+    "diagnostic_reward": 1.0,
+    "native_harbor_reward": null,
+    "total_s": 130.989,
+    "diagnostic_batch": "diagnostics2",
+    "software": "shared py3.12.16 numpy1.26.4 scipy1.15.3 pandas2.2.3 sklearn1.5.2 pytest8.3.5",
+    "assertion_summary": "4 passed, 2 warnings in 2.00s",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics2/clinical-metadata-recovery-oracle-1/receipt.json"
+  },
+  {
+    "task": "eeg-erp-recovery",
+    "mode": "oracle",
+    "repeat": 1,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.022,
+    "oracle": {
+      "wall_s": 24.088,
+      "exit_code": 0,
+      "max_rss_kib": null
+    },
+    "artifacts": [
+      {
+        "path": "/app/results/erp_features.csv",
+        "bytes": 2076,
+        "sha256": "72bc184ff831aa7e28360c19a9d47d0cdb3c811f14e6b02a2536bc2e09cade22"
+      },
+      {
+        "path": "/app/results/erp_waveforms.csv",
+        "bytes": 643911,
+        "sha256": "9fed5c43e5a7d58c79b612fa7430a8df0712cc53bac06df18ad97107e769cd01"
+      },
+      {
+        "path": "/app/results/qc_report.json",
+        "bytes": 9664,
+        "sha256": "807b5a15d8ca9d9a1ff31ae6c8aae12999a8950c3727e131bd06d710f1ba6d06"
+      }
+    ],
+    "verifier": {
+      "wall_s": 3.317,
+      "exit_code": 0,
+      "max_rss_kib": null
+    },
+    "diagnostic_reward": 1.0,
+    "native_harbor_reward": null,
+    "total_s": 27.439,
+    "diagnostic_batch": "diagnostics2",
+    "software": "shared py3.12.16 numpy1.26.4 scipy1.15.3 pandas2.2.3 sklearn1.5.2 pytest8.3.5",
+    "assertion_summary": "48 passed, 2 warnings in 2.69s",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics2/eeg-erp-recovery-oracle-1/receipt.json"
+  },
+  {
+    "task": "iod-mode-separation",
+    "mode": "oracle",
+    "repeat": 1,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.022,
+    "oracle": {
+      "wall_s": 20.609,
+      "exit_code": 0,
+      "max_rss_kib": null
+    },
+    "artifacts": [
+      {
+        "path": "/app/results/iod_report.json",
+        "bytes": 29,
+        "sha256": "17426e9484833cd59bc9f3e1645e267e68adae3fe50da01dc800957be6489a30"
+      },
+      {
+        "path": "/app/results/iod_components.csv",
+        "bytes": 49386,
+        "sha256": "406a9dc160c6e7fc93b6215f6d99089ce8c153566f59c9d324ca5b850330eee6"
+      }
+    ],
+    "verifier": {
+      "wall_s": 1.29,
+      "exit_code": 0,
+      "max_rss_kib": null
+    },
+    "diagnostic_reward": 1.0,
+    "native_harbor_reward": null,
+    "total_s": 21.926,
+    "diagnostic_batch": "diagnostics2",
+    "software": "shared py3.12.16 numpy1.26.4 scipy1.15.3 pandas2.2.3 sklearn1.5.2 pytest8.3.5",
+    "assertion_summary": "9 passed, 2 warnings in 0.72s",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics2/iod-mode-separation-oracle-1/receipt.json"
+  },
+  {
+    "task": "mri-harmonization",
+    "mode": "oracle",
+    "repeat": 1,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.025,
+    "oracle": {
+      "wall_s": 3.838,
+      "exit_code": 0,
+      "max_rss_kib": null
+    },
+    "artifacts": [
+      {
+        "path": "/app/submission/harmonization_model.json",
+        "bytes": 113393,
+        "sha256": "61e6697bcd8a1b37360f42308b5967d72d964097666ebbebbf87d173e21bff91"
+      }
+    ],
+    "verifier": {
+      "wall_s": 4.099,
+      "exit_code": 0,
+      "max_rss_kib": null
+    },
+    "diagnostic_reward": 1.0,
+    "native_harbor_reward": null,
+    "total_s": 7.965,
+    "diagnostic_batch": "diagnostics2",
+    "software": "shared py3.12.16 numpy1.26.4 scipy1.15.3 pandas2.2.3 sklearn1.5.2 pytest8.3.5",
+    "assertion_summary": "8 passed, 2 warnings in 3.15s",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics2/mri-harmonization-oracle-1/receipt.json"
+  },
+  {
+    "task": "sparse-network-assimilation",
+    "mode": "oracle",
+    "repeat": 1,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.025,
+    "oracle": {
+      "wall_s": 900.004,
+      "exit_code": 124,
+      "max_rss_kib": null
+    },
+    "artifacts": [],
+    "verifier": {
+      "wall_s": 0.56,
+      "exit_code": 0,
+      "max_rss_kib": null
+    },
+    "diagnostic_reward": 0.0,
+    "native_harbor_reward": null,
+    "total_s": 900.589,
+    "diagnostic_batch": "diagnostics2",
+    "software": "shared py3.12.16 numpy1.26.4 scipy1.15.3 pandas2.2.3 sklearn1.5.2 pytest8.3.5",
+    "assertion_summary": null,
+    "execution_failure": "wall-clock screening cap",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics2/sparse-network-assimilation-oracle-1/receipt.json"
+  },
+  {
+    "task": "variable-star-vetting",
+    "mode": "oracle",
+    "repeat": 1,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 2048,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.03,
+    "oracle": {
+      "wall_s": 14.051,
+      "exit_code": 1,
+      "max_rss_kib": null
+    },
+    "artifacts": [],
+    "verifier": {
+      "wall_s": 0.631,
+      "exit_code": 0,
+      "max_rss_kib": null
+    },
+    "diagnostic_reward": 0.0,
+    "native_harbor_reward": null,
+    "total_s": 14.712,
+    "diagnostic_batch": "diagnostics2",
+    "software": "shared py3.12.16 numpy1.26.4 scipy1.15.3 pandas2.2.3 sklearn1.5.2 pytest8.3.5",
+    "assertion_summary": "4 passed, 3 warnings, 4 errors in 0.07s",
+    "execution_failure": "numpy.core._exceptions._ArrayMemoryError: Unable to allocate 1.23 GiB for an array with shape (636, 259145) and data type float64",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics2/variable-star-vetting-oracle-1/receipt.json"
+  },
+  {
+    "task": "clinical-metadata-recovery",
+    "mode": "nop",
+    "repeat": 2,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.031,
+    "oracle": {
+      "wall_s": 0.019,
+      "exit_code": 0,
+      "max_rss_kib": 1040
+    },
+    "artifacts": [],
+    "verifier": {
+      "wall_s": 4.576,
+      "exit_code": 0,
+      "max_rss_kib": 89308
+    },
+    "diagnostic_reward": 0.0,
+    "native_harbor_reward": null,
+    "total_s": 4.626,
+    "diagnostic_batch": "diagnostics3",
+    "software": "shared py3.12.16 numpy1.26.4 scipy1.15.3 pandas2.2.3 sklearn1.5.2 pytest8.3.5",
+    "assertion_summary": "4 failed, 3 warnings in 1.97s",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics3/clinical-metadata-recovery-nop-2/receipt.json"
+  },
+  {
+    "task": "clinical-metadata-recovery",
+    "mode": "oracle",
+    "repeat": 2,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.032,
+    "oracle": {
+      "wall_s": 127.106,
+      "exit_code": 0,
+      "max_rss_kib": 287316
+    },
+    "artifacts": [
+      {
+        "path": "/root/results/recovered_metadata.tsv",
+        "bytes": 18367,
+        "sha256": "41e92085c95f815a7c5b92fde15b0750f18faeaaaf5fa5347649446aa777b48d"
+      }
+    ],
+    "verifier": {
+      "wall_s": 2.592,
+      "exit_code": 0,
+      "max_rss_kib": 92180
+    },
+    "diagnostic_reward": 1.0,
+    "native_harbor_reward": null,
+    "total_s": 129.732,
+    "diagnostic_batch": "diagnostics3",
+    "software": "shared py3.12.16 numpy1.26.4 scipy1.15.3 pandas2.2.3 sklearn1.5.2 pytest8.3.5",
+    "assertion_summary": "4 passed, 2 warnings in 2.00s",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics3/clinical-metadata-recovery-oracle-2/receipt.json"
+  },
+  {
+    "task": "eeg-erp-recovery",
+    "mode": "nop",
+    "repeat": 2,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.033,
+    "oracle": {
+      "wall_s": 0.015,
+      "exit_code": 0,
+      "max_rss_kib": 1100
+    },
+    "artifacts": [],
+    "verifier": {
+      "wall_s": 6.554,
+      "exit_code": 0,
+      "max_rss_kib": 94236
+    },
+    "diagnostic_reward": 0.0,
+    "native_harbor_reward": null,
+    "total_s": 6.604,
+    "diagnostic_batch": "diagnostics3",
+    "software": "shared py3.12.16 numpy1.26.4 scipy1.15.3 pandas2.2.3 sklearn1.5.2 pytest8.3.5",
+    "assertion_summary": "3 failed, 3 warnings, 45 errors in 5.93s",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics3/eeg-erp-recovery-nop-2/receipt.json"
+  },
+  {
+    "task": "eeg-erp-recovery",
+    "mode": "oracle",
+    "repeat": 2,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.027,
+    "oracle": {
+      "wall_s": 18.99,
+      "exit_code": 0,
+      "max_rss_kib": 421828
+    },
+    "artifacts": [
+      {
+        "path": "/app/results/erp_features.csv",
+        "bytes": 2076,
+        "sha256": "72bc184ff831aa7e28360c19a9d47d0cdb3c811f14e6b02a2536bc2e09cade22"
+      },
+      {
+        "path": "/app/results/erp_waveforms.csv",
+        "bytes": 643911,
+        "sha256": "9fed5c43e5a7d58c79b612fa7430a8df0712cc53bac06df18ad97107e769cd01"
+      },
+      {
+        "path": "/app/results/qc_report.json",
+        "bytes": 9664,
+        "sha256": "807b5a15d8ca9d9a1ff31ae6c8aae12999a8950c3727e131bd06d710f1ba6d06"
+      }
+    ],
+    "verifier": {
+      "wall_s": 3.14,
+      "exit_code": 0,
+      "max_rss_kib": 93828
+    },
+    "diagnostic_reward": 1.0,
+    "native_harbor_reward": null,
+    "total_s": 22.173,
+    "diagnostic_batch": "diagnostics3",
+    "software": "shared py3.12.16 numpy1.26.4 scipy1.15.3 pandas2.2.3 sklearn1.5.2 pytest8.3.5",
+    "assertion_summary": "48 passed, 2 warnings in 2.53s",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics3/eeg-erp-recovery-oracle-2/receipt.json"
+  },
+  {
+    "task": "iod-mode-separation",
+    "mode": "nop",
+    "repeat": 2,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.03,
+    "oracle": {
+      "wall_s": 0.019,
+      "exit_code": 0,
+      "max_rss_kib": 1048
+    },
+    "artifacts": [],
+    "verifier": {
+      "wall_s": 1.307,
+      "exit_code": 0,
+      "max_rss_kib": 84288
+    },
+    "diagnostic_reward": 0.0,
+    "native_harbor_reward": null,
+    "total_s": 1.357,
+    "diagnostic_batch": "diagnostics3",
+    "software": "shared py3.12.16 numpy1.26.4 scipy1.15.3 pandas2.2.3 sklearn1.5.2 pytest8.3.5",
+    "assertion_summary": "3 warnings, 9 errors in 0.76s",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics3/iod-mode-separation-nop-2/receipt.json"
+  },
+  {
+    "task": "iod-mode-separation",
+    "mode": "oracle",
+    "repeat": 2,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.03,
+    "oracle": {
+      "wall_s": 19.625,
+      "exit_code": 0,
+      "max_rss_kib": 109464
+    },
+    "artifacts": [
+      {
+        "path": "/app/results/iod_report.json",
+        "bytes": 29,
+        "sha256": "17426e9484833cd59bc9f3e1645e267e68adae3fe50da01dc800957be6489a30"
+      },
+      {
+        "path": "/app/results/iod_components.csv",
+        "bytes": 49386,
+        "sha256": "406a9dc160c6e7fc93b6215f6d99089ce8c153566f59c9d324ca5b850330eee6"
+      }
+    ],
+    "verifier": {
+      "wall_s": 1.248,
+      "exit_code": 0,
+      "max_rss_kib": 84128
+    },
+    "diagnostic_reward": 1.0,
+    "native_harbor_reward": null,
+    "total_s": 20.908,
+    "diagnostic_batch": "diagnostics3",
+    "software": "shared py3.12.16 numpy1.26.4 scipy1.15.3 pandas2.2.3 sklearn1.5.2 pytest8.3.5",
+    "assertion_summary": "9 passed, 2 warnings in 0.70s",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics3/iod-mode-separation-oracle-2/receipt.json"
+  },
+  {
+    "task": "mri-harmonization",
+    "mode": "nop",
+    "repeat": 2,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.029,
+    "oracle": {
+      "wall_s": 0.023,
+      "exit_code": 0,
+      "max_rss_kib": 1052
+    },
+    "artifacts": [],
+    "verifier": {
+      "wall_s": 1.373,
+      "exit_code": 1,
+      "max_rss_kib": 60220
+    },
+    "diagnostic_reward": 0.0,
+    "native_harbor_reward": null,
+    "total_s": 1.425,
+    "diagnostic_batch": "diagnostics3",
+    "software": "shared py3.12.16 numpy1.26.4 scipy1.15.3 pandas2.2.3 sklearn1.5.2 pytest8.3.5",
+    "assertion_summary": "1 passed, 3 warnings, 7 errors in 0.82s",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics3/mri-harmonization-nop-2/receipt.json"
+  },
+  {
+    "task": "mri-harmonization",
+    "mode": "oracle",
+    "repeat": 2,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.033,
+    "oracle": {
+      "wall_s": 0.95,
+      "exit_code": 0,
+      "max_rss_kib": 46892
+    },
+    "artifacts": [
+      {
+        "path": "/app/submission/harmonization_model.json",
+        "bytes": 113393,
+        "sha256": "61e6697bcd8a1b37360f42308b5967d72d964097666ebbebbf87d173e21bff91"
+      }
+    ],
+    "verifier": {
+      "wall_s": 3.638,
+      "exit_code": 0,
+      "max_rss_kib": 61112
+    },
+    "diagnostic_reward": 1.0,
+    "native_harbor_reward": null,
+    "total_s": 4.624,
+    "diagnostic_batch": "diagnostics3",
+    "software": "shared py3.12.16 numpy1.26.4 scipy1.15.3 pandas2.2.3 sklearn1.5.2 pytest8.3.5",
+    "assertion_summary": "8 passed, 2 warnings in 3.09s",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics3/mri-harmonization-oracle-2/receipt.json"
+  },
+  {
+    "task": "sparse-network-assimilation",
+    "mode": "nop",
+    "repeat": 2,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.025,
+    "oracle": {
+      "wall_s": 0.015,
+      "exit_code": 0,
+      "max_rss_kib": 1124
+    },
+    "artifacts": [],
+    "verifier": {
+      "wall_s": 0.508,
+      "exit_code": 0,
+      "max_rss_kib": 43064
+    },
+    "diagnostic_reward": 0.0,
+    "native_harbor_reward": null,
+    "total_s": 0.549,
+    "diagnostic_batch": "diagnostics3",
+    "software": "shared py3.12.16 numpy1.26.4 scipy1.15.3 pandas2.2.3 sklearn1.5.2 pytest8.3.5",
+    "assertion_summary": null,
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics3/sparse-network-assimilation-nop-2/receipt.json"
+  },
+  {
+    "task": "sparse-network-assimilation",
+    "mode": "oracle",
+    "repeat": 2,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.027,
+    "oracle": {
+      "wall_s": 900.007,
+      "exit_code": 124,
+      "max_rss_kib": null
+    },
+    "artifacts": [],
+    "verifier": {
+      "wall_s": 0.516,
+      "exit_code": 0,
+      "max_rss_kib": 43184
+    },
+    "diagnostic_reward": 0.0,
+    "native_harbor_reward": null,
+    "total_s": 900.551,
+    "diagnostic_batch": "diagnostics3",
+    "software": "shared py3.12.16 numpy1.26.4 scipy1.15.3 pandas2.2.3 sklearn1.5.2 pytest8.3.5",
+    "assertion_summary": null,
+    "execution_failure": "wall-clock screening cap",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics3/sparse-network-assimilation-oracle-2/receipt.json"
+  },
+  {
+    "task": "variable-star-vetting",
+    "mode": "nop",
+    "repeat": 2,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 2048,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.048,
+    "oracle": {
+      "wall_s": 0.02,
+      "exit_code": 0,
+      "max_rss_kib": 1024
+    },
+    "artifacts": [],
+    "verifier": {
+      "wall_s": 0.593,
+      "exit_code": 0,
+      "max_rss_kib": 31192
+    },
+    "diagnostic_reward": 0.0,
+    "native_harbor_reward": null,
+    "total_s": 0.661,
+    "diagnostic_batch": "diagnostics3",
+    "software": "shared py3.12.16 numpy1.26.4 scipy1.15.3 pandas2.2.3 sklearn1.5.2 pytest8.3.5; numpy1.26.4 scipy1.11.4 override",
+    "assertion_summary": "4 passed, 3 warnings, 4 errors in 0.07s",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics3/variable-star-vetting-nop-2/receipt.json"
+  },
+  {
+    "task": "variable-star-vetting",
+    "mode": "oracle",
+    "repeat": 2,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 2048,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.024,
+    "oracle": {
+      "wall_s": 118.399,
+      "exit_code": 0,
+      "max_rss_kib": 298580
+    },
+    "artifacts": [
+      {
+        "path": "/root/results/output.csv",
+        "bytes": 2076,
+        "sha256": "ff6eb0a0e2cd607022396f2286225fa7af287ad7d2ffa78f293b9928bef3335b"
+      }
+    ],
+    "verifier": {
+      "wall_s": 0.569,
+      "exit_code": 0,
+      "max_rss_kib": 31356
+    },
+    "diagnostic_reward": 1.0,
+    "native_harbor_reward": null,
+    "total_s": 118.995,
+    "diagnostic_batch": "diagnostics3",
+    "software": "shared py3.12.16 numpy1.26.4 scipy1.15.3 pandas2.2.3 sklearn1.5.2 pytest8.3.5; numpy1.26.4 scipy1.11.4 override",
+    "assertion_summary": "8 passed, 2 warnings in 0.03s",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics3/variable-star-vetting-oracle-2/receipt.json"
+  },
+  {
+    "task": "variable-star-vetting",
+    "mode": "oracle",
+    "repeat": 3,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 2048,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.025,
+    "oracle": {
+      "wall_s": 117.551,
+      "exit_code": 0,
+      "max_rss_kib": 297708
+    },
+    "artifacts": [
+      {
+        "path": "/root/results/output.csv",
+        "bytes": 2076,
+        "sha256": "ff6eb0a0e2cd607022396f2286225fa7af287ad7d2ffa78f293b9928bef3335b"
+      }
+    ],
+    "verifier": {
+      "wall_s": 0.579,
+      "exit_code": 0,
+      "max_rss_kib": 31256
+    },
+    "diagnostic_reward": 1.0,
+    "native_harbor_reward": null,
+    "total_s": 118.158,
+    "diagnostic_batch": "diagnostics4",
+    "software": "shared py3.12.16 numpy1.26.4 scipy1.15.3 pandas2.2.3 sklearn1.5.2 pytest8.3.5; numpy1.26.4 scipy1.11.4 override",
+    "assertion_summary": "8 passed, 2 warnings in 0.03s",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics4/variable-star-vetting-oracle-3/receipt.json"
+  },
+  {
+    "task": "internal-tide-flux",
+    "mode": "nop",
+    "repeat": 1,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.023,
+    "oracle": {
+      "wall_s": 0.015,
+      "exit_code": 0,
+      "max_rss_kib": 1076
+    },
+    "artifacts": [],
+    "verifier": {
+      "wall_s": 0.664,
+      "exit_code": 0,
+      "max_rss_kib": 39460
+    },
+    "diagnostic_reward": 0.0,
+    "native_harbor_reward": null,
+    "total_s": 0.703,
+    "diagnostic_batch": "diagnostics5",
+    "software": "shared py3.12.16 numpy1.26.4 scipy1.15.3 pandas2.2.3 sklearn1.5.2 pytest8.3.5",
+    "assertion_summary": "3 warnings, 1 error in 0.13s",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics5/internal-tide-flux-nop-1/receipt.json"
+  },
+  {
+    "task": "internal-tide-flux",
+    "mode": "oracle",
+    "repeat": 1,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.026,
+    "oracle": {
+      "wall_s": 2.13,
+      "exit_code": 1,
+      "max_rss_kib": 111740
+    },
+    "artifacts": [
+      {
+        "path": "/app/tidal_flux.py",
+        "bytes": 40019,
+        "sha256": "c1d0743bd6fae35ccf31cae9c54479b149d5af37c7f82ec9f0576bf96a758f5a"
+      }
+    ],
+    "verifier": {
+      "wall_s": 0.648,
+      "exit_code": 0,
+      "max_rss_kib": 39424
+    },
+    "diagnostic_reward": 0.0,
+    "native_harbor_reward": null,
+    "total_s": 2.806,
+    "diagnostic_batch": "diagnostics5",
+    "software": "shared py3.12.16 numpy1.26.4 scipy1.15.3 pandas2.2.3 sklearn1.5.2 pytest8.3.5",
+    "assertion_summary": "3 warnings, 1 error in 0.12s",
+    "execution_failure": "AttributeError: module 'numpy' has no attribute 'trapezoid'",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics5/internal-tide-flux-oracle-1/receipt.json"
+  },
+  {
+    "task": "internal-tide-flux",
+    "mode": "oracle",
+    "repeat": 2,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.028,
+    "oracle": {
+      "wall_s": 1.603,
+      "exit_code": 1,
+      "max_rss_kib": 111880
+    },
+    "artifacts": [
+      {
+        "path": "/app/tidal_flux.py",
+        "bytes": 40019,
+        "sha256": "c1d0743bd6fae35ccf31cae9c54479b149d5af37c7f82ec9f0576bf96a758f5a"
+      }
+    ],
+    "verifier": {
+      "wall_s": 0.664,
+      "exit_code": 0,
+      "max_rss_kib": 39512
+    },
+    "diagnostic_reward": 0.0,
+    "native_harbor_reward": null,
+    "total_s": 2.298,
+    "diagnostic_batch": "diagnostics5",
+    "software": "shared py3.12.16 numpy1.26.4 scipy1.15.3 pandas2.2.3 sklearn1.5.2 pytest8.3.5",
+    "assertion_summary": "3 warnings, 1 error in 0.12s",
+    "execution_failure": "AttributeError: module 'numpy' has no attribute 'trapezoid'",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics5/internal-tide-flux-oracle-2/receipt.json"
+  },
+  {
+    "task": "internal-tide-flux",
+    "mode": "nop",
+    "repeat": 1,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.03,
+    "oracle": {
+      "wall_s": 0.023,
+      "exit_code": 0,
+      "max_rss_kib": 1028
+    },
+    "artifacts": [],
+    "verifier": {
+      "wall_s": 1.89,
+      "exit_code": 0,
+      "max_rss_kib": 37928
+    },
+    "diagnostic_reward": 0.0,
+    "native_harbor_reward": null,
+    "total_s": 1.944,
+    "diagnostic_batch": "diagnostics6",
+    "software": "Python 3.12.16, NumPy 2.1.3, SciPy 1.15.3 fallback; 1.14.1 wheel extraction failed before completed transfer, psutil 6.1.0; pytest 8.3.5",
+    "assertion_summary": "4 passed, 3 skipped, 3 warnings, 2 errors in 1.29s",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics6/internal-tide-flux-nop-1/receipt.json"
+  },
+  {
+    "task": "internal-tide-flux",
+    "mode": "oracle",
+    "repeat": 1,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.031,
+    "oracle": {
+      "wall_s": 42.759,
+      "exit_code": 0,
+      "max_rss_kib": 538648
+    },
+    "artifacts": [
+      {
+        "path": "/app/tidal_flux.py",
+        "bytes": 40019,
+        "sha256": "c1d0743bd6fae35ccf31cae9c54479b149d5af37c7f82ec9f0576bf96a758f5a"
+      }
+    ],
+    "verifier": {
+      "wall_s": 1.9,
+      "exit_code": 0,
+      "max_rss_kib": 35492
+    },
+    "diagnostic_reward": 0.0,
+    "native_harbor_reward": null,
+    "total_s": 44.693,
+    "diagnostic_batch": "diagnostics6",
+    "software": "Python 3.12.16, NumPy 2.1.3, SciPy 1.15.3 fallback; 1.14.1 wheel extraction failed before completed transfer, psutil 6.1.0; pytest 8.3.5",
+    "assertion_summary": "5 passed, 3 skipped, 3 warnings, 1 error in 1.31s",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics6/internal-tide-flux-oracle-1/receipt.json"
+  },
+  {
+    "task": "internal-tide-flux",
+    "mode": "oracle",
+    "repeat": 2,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.023,
+    "oracle": {
+      "wall_s": 39.44,
+      "exit_code": 0,
+      "max_rss_kib": 539124
+    },
+    "artifacts": [
+      {
+        "path": "/app/tidal_flux.py",
+        "bytes": 40019,
+        "sha256": "c1d0743bd6fae35ccf31cae9c54479b149d5af37c7f82ec9f0576bf96a758f5a"
+      }
+    ],
+    "verifier": {
+      "wall_s": 2.225,
+      "exit_code": 0,
+      "max_rss_kib": 36436
+    },
+    "diagnostic_reward": 0.0,
+    "native_harbor_reward": null,
+    "total_s": 41.691,
+    "diagnostic_batch": "diagnostics6",
+    "software": "Python 3.12.16, NumPy 2.1.3, SciPy 1.15.3 fallback; 1.14.1 wheel extraction failed before completed transfer, psutil 6.1.0; pytest 8.3.5",
+    "assertion_summary": "5 passed, 3 skipped, 3 warnings, 1 error in 1.64s",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics6/internal-tide-flux-oracle-2/receipt.json"
+  },
+  {
+    "task": "internal-tide-flux",
+    "mode": "nop",
+    "repeat": 1,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.026,
+    "oracle": {
+      "wall_s": 0.02,
+      "exit_code": 0,
+      "max_rss_kib": 1128
+    },
+    "artifacts": [],
+    "verifier": {
+      "wall_s": 1.843,
+      "exit_code": 0,
+      "max_rss_kib": 38148
+    },
+    "diagnostic_reward": 0.0,
+    "native_harbor_reward": null,
+    "total_s": 1.889,
+    "diagnostic_batch": "diagnostics7",
+    "software": "Python 3.12.16, NumPy 2.1.3, SciPy 1.14.1, psutil 6.1.0; pytest 8.3.5",
+    "assertion_summary": "4 passed, 3 skipped, 3 warnings, 2 errors in 1.29s",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics7/internal-tide-flux-nop-1/receipt.json"
+  },
+  {
+    "task": "internal-tide-flux",
+    "mode": "oracle",
+    "repeat": 1,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.025,
+    "oracle": {
+      "wall_s": 37.376,
+      "exit_code": 0,
+      "max_rss_kib": 536128
+    },
+    "artifacts": [
+      {
+        "path": "/app/tidal_flux.py",
+        "bytes": 40019,
+        "sha256": "c1d0743bd6fae35ccf31cae9c54479b149d5af37c7f82ec9f0576bf96a758f5a"
+      }
+    ],
+    "verifier": {
+      "wall_s": 140.952,
+      "exit_code": 0,
+      "max_rss_kib": 616600
+    },
+    "diagnostic_reward": 1.0,
+    "native_harbor_reward": null,
+    "total_s": 178.356,
+    "diagnostic_batch": "diagnostics7",
+    "software": "Python 3.12.16, NumPy 2.1.3, SciPy 1.14.1, psutil 6.1.0; pytest 8.3.5",
+    "assertion_summary": "6 passed, 3 skipped, 2 warnings in 140.41s (0:02:20)",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics7/internal-tide-flux-oracle-1/receipt.json"
+  },
+  {
+    "task": "internal-tide-flux",
+    "mode": "oracle",
+    "repeat": 2,
+    "backend": "non-Harbor bubblewrap",
+    "model": null,
+    "build_seconds": null,
+    "cpus": 2,
+    "ram_mb": 4096,
+    "memory_enforcement": "per-process virtual address limit, not container-wide RSS",
+    "environment_image": null,
+    "declared_network": "public",
+    "actual_network": "isolated",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "setup_s": 0.007,
+    "oracle": {
+      "wall_s": 36.892,
+      "exit_code": 0,
+      "max_rss_kib": 535336
+    },
+    "artifacts": [
+      {
+        "path": "/app/tidal_flux.py",
+        "bytes": 40019,
+        "sha256": "c1d0743bd6fae35ccf31cae9c54479b149d5af37c7f82ec9f0576bf96a758f5a"
+      }
+    ],
+    "verifier": {
+      "wall_s": 143.398,
+      "exit_code": 0,
+      "max_rss_kib": 616300
+    },
+    "diagnostic_reward": 1.0,
+    "native_harbor_reward": null,
+    "total_s": 180.3,
+    "diagnostic_batch": "diagnostics7",
+    "software": "Python 3.12.16, NumPy 2.1.3, SciPy 1.14.1, psutil 6.1.0; pytest 8.3.5",
+    "assertion_summary": "6 passed, 3 skipped, 2 warnings in 142.87s (0:02:22)",
+    "host": "reference-linux",
+    "receipt_relative_to_screen_workspace": "diagnostics7/internal-tide-flux-oracle-2/receipt.json"
+  }
+]

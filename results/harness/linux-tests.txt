@@ -1,0 +1,12 @@
+test_independent_cells_and_missing_denominators (tests.test_analysis.AnalysisTests.test_independent_cells_and_missing_denominators) ... ok
+test_missing_reward_stays_missing (tests.test_harness.AdapterTest.test_missing_reward_stays_missing) ... ok
+test_prompt_budget_and_unchanged_verifier (tests.test_harness.AdapterTest.test_prompt_budget_and_unchanged_verifier) ... ok
+test_host_relay_and_conservative_cap (tests.test_harness.BudgetTest.test_host_relay_and_conservative_cap) ... ok
+test_provider_limit_distinct_from_experiment_limit (tests.test_harness.BudgetTest.test_provider_limit_distinct_from_experiment_limit) ... ok
+test_unknown_usage_keeps_reservation (tests.test_harness.BudgetTest.test_unknown_usage_keeps_reservation) ... ok
+test_timeout_before_collection (tests.test_harness.DeadlineTest.test_timeout_before_collection) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.054s
+
+OK

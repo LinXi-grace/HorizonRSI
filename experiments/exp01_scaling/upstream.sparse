@@ -1,0 +1,8 @@
+/release-notes-v0.1.0.md
+/tasks/*/*/*/task.toml
+/tasks/earth-sciences/atmospheric-sciences/iod-mode-separation/
+/tasks/earth-sciences/ocean-sciences/internal-tide-flux/
+/tasks/life-sciences/medicine/clinical-metadata-recovery/
+/tasks/life-sciences/neuroscience/eeg-erp-recovery/
+/tasks/life-sciences/neuroscience/mri-harmonization/
+/tasks/physical-sciences/astronomy/variable-star-vetting/

@@ -1,0 +1,13 @@
+{
+  "host": "reference-linux",
+  "utc": "2026-11-30T07:17:52.190576+00:00",
+  "input": "eight synthetic smoke fixtures, two tasks, two budgets, two prompts",
+  "checked": [
+    "control grouping",
+    "missing scores",
+    "difference-in-differences",
+    "two PNG files"
+  ],
+  "success": true,
+  "paid_calls": 0
+}

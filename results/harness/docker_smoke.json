@@ -1,0 +1,78 @@
+[
+  {
+    "run_id": "7800574db54b43a498694861de3926bc",
+    "agent": "nop",
+    "budget_seconds": 12,
+    "actual_seconds": 0.00017025000124704093,
+    "termination": "normal",
+    "score": 0.0,
+    "exception_type": null,
+    "deliverable_status": "none",
+    "timing": {
+      "started_at_unix": 1796019652.1600819,
+      "deadline_unix": 1796019664.1600819,
+      "active_seconds": 0.00017025000124704093,
+      "collection_boundary_ok": true,
+      "boundary_finished_at_unix": 1796019652.160254,
+      "boundary_after_deadline_seconds": 0.0
+    },
+    "case": "nop"
+  },
+  {
+    "run_id": "8c9acdc886494927ba42429bcdec70fe",
+    "agent": "oracle",
+    "budget_seconds": 12,
+    "actual_seconds": 0.3701817920009489,
+    "termination": "normal",
+    "score": 1.0,
+    "exception_type": null,
+    "deliverable_status": "complete",
+    "timing": {
+      "started_at_unix": 1796019657.783832,
+      "deadline_unix": 1796019669.783832,
+      "active_seconds": 0.3701817920009489,
+      "collection_boundary_ok": true,
+      "boundary_finished_at_unix": 1796019658.15402,
+      "boundary_after_deadline_seconds": 0.0
+    },
+    "case": "oracle"
+  },
+  {
+    "run_id": "6af5eb8c7fcb4068b9e42f0c24557509",
+    "agent": "smoke",
+    "budget_seconds": 2,
+    "actual_seconds": 2.0024068749989965,
+    "termination": "timeout",
+    "score": 1.0,
+    "exception_type": "AgentTimeoutError",
+    "deliverable_status": "complete",
+    "timing": {
+      "started_at_unix": 1796019663.901628,
+      "deadline_unix": 1796019665.901628,
+      "active_seconds": 2.0024068749989965,
+      "collection_boundary_ok": true,
+      "boundary_finished_at_unix": 1796019666.106449,
+      "boundary_after_deadline_seconds": 0.20482087135314941
+    },
+    "case": "timeout-smoke"
+  },
+  {
+    "run_id": "fa084e52c4324711b74ea441c03ad859",
+    "agent": "smoke",
+    "budget_seconds": 12,
+    "actual_seconds": 0.10757933299464639,
+    "termination": "normal",
+    "score": 1.0,
+    "exception_type": null,
+    "deliverable_status": "complete",
+    "timing": {
+      "started_at_unix": 1796019671.9184341,
+      "deadline_unix": 1796019683.9184341,
+      "active_seconds": 0.10757933299464639,
+      "collection_boundary_ok": true,
+      "boundary_finished_at_unix": 1796019672.1606662,
+      "boundary_after_deadline_seconds": 0.0
+    },
+    "case": "early-smoke"
+  }
+]

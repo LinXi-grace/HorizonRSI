@@ -1,0 +1,48 @@
+{
+  "benchmark_commit": "50cbed2961c727f85e5af38b0e4fb6b00a28eff0",
+  "budgets": [
+    2,
+    4,
+    8,
+    16,
+    24
+  ],
+  "conditions": [
+    "native",
+    "horizonrsi"
+  ],
+  "prepared_cells": 60,
+  "tasks": [
+    {
+      "task_id": "mri-harmonization",
+      "budget_condition_cells": 10,
+      "verified_grader_files": 12
+    },
+    {
+      "task_id": "eeg-erp-recovery",
+      "budget_condition_cells": 10,
+      "verified_grader_files": 17
+    },
+    {
+      "task_id": "clinical-metadata-recovery",
+      "budget_condition_cells": 10,
+      "verified_grader_files": 6
+    },
+    {
+      "task_id": "variable-star-vetting",
+      "budget_condition_cells": 10,
+      "verified_grader_files": 5
+    },
+    {
+      "task_id": "internal-tide-flux",
+      "budget_condition_cells": 10,
+      "verified_grader_files": 24
+    },
+    {
+      "task_id": "iod-mode-separation",
+      "budget_condition_cells": 10,
+      "verified_grader_files": 5
+    }
+  ],
+  "paid_trials": 0
+}

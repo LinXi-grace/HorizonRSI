@@ -1,0 +1,71 @@
+{
+  "experiment_id": "exp01_scaling",
+  "run_id": "76a86210304442009b2bc66801b312e2",
+  "task_id": "terminus-smoke",
+  "benchmark_version": "50cbed2961c727f85e5af38b0e4fb6b00a28eff0",
+  "agent": "terminus-2",
+  "agent_version": "0.27.0",
+  "model_id": "synthetic-horizon-v1",
+  "domain": "synthetic",
+  "task_type": null,
+  "condition": "native",
+  "budget_seconds": 65,
+  "repeat": 1,
+  "control_digest": "synthetic",
+  "run_kind": "smoke",
+  "declared_artifacts": [
+    "/app/value"
+  ],
+  "termination": "normal",
+  "rewards": {
+    "reward": 1.0
+  },
+  "score": 1.0,
+  "actual_seconds": 1.2874566250029602,
+  "tool_calls": 3,
+  "api_calls": 3,
+  "input_tokens": 420,
+  "output_tokens": 90,
+  "cached_tokens": 60,
+  "cost_usd": null,
+  "context_compactions": 0,
+  "context_samples": [
+    {
+      "elapsed_seconds": 0.5040109157562256,
+      "prompt_tokens": 140
+    },
+    {
+      "elapsed_seconds": 0.9726309776306152,
+      "prompt_tokens": 140
+    },
+    {
+      "elapsed_seconds": 1.1853947639465332,
+      "prompt_tokens": 140
+    }
+  ],
+  "deliverable_status": "complete",
+  "scientific_compute_seconds": null,
+  "workspace_snapshot": "workspace.json",
+  "timing": {
+    "started_at_unix": 1796020755.3652291,
+    "deadline_unix": 1796020820.3652291,
+    "active_seconds": 1.2874566250029602,
+    "collection_boundary_ok": true,
+    "boundary_finished_at_unix": 1796020756.797573,
+    "boundary_after_deadline_seconds": 0.0
+  },
+  "exception_type": null,
+  "harbor_valid_reward": true,
+  "environment_setup_seconds": 1.566549,
+  "agent_setup_seconds": 2.398102,
+  "verification_seconds": 3.323005,
+  "harbor_agent_phase_seconds": 1.434711,
+  "delivered_artifacts": {
+    "/app/value": "ok"
+  },
+  "inflight_api_calls_at_close": 0,
+  "cost_usd_upper_bound": 0.0006,
+  "trial_cap_usd": 0.5,
+  "test_api_fee_usd": 0,
+  "execution_host": "Local arm64 Docker Desktop, prior exploratory engineering smoke"
+}

@@ -1,0 +1,14 @@
+{
+  "model_id": null,
+  "model_version": null,
+  "base_url": null,
+  "api_key_env": "HORIZONRSI_API_KEY",
+  "context_tokens": null,
+  "provider_max_input_tokens": null,
+  "max_output_tokens": null,
+  "temperature": 0,
+  "summarize_threshold": 8000,
+  "input_usd_per_million": null,
+  "output_usd_per_million": null,
+  "trial_cap_usd": null
+}
