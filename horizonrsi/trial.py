@@ -120,7 +120,8 @@ async def with_deadline(run, budget, clock, instruction, environment, context, q
             await asyncio.gather(work, armed, return_exceptions=True)
 
 
-async def execute(folder, task_dir, record, conf, relay, *, smoke_agent_path=None,backend="harbor",tools_dir=None,boundary_probe_seconds=0):
+async def execute(folder, task_dir, record, conf, relay, *, smoke_agent_path=None,backend="harbor",tools_dir=None,boundary_probe_seconds=0,
+                  stage_inputs=None, collect_frozen=None, skip_verification=False):
     os.environ.setdefault("LITELLM_LOCAL_MODEL_COST_MAP", "True")
     from harbor.models.trial.config import TrialConfig
     from harbor.trial.trial import Trial
@@ -154,12 +155,14 @@ async def execute(folder, task_dir, record, conf, relay, *, smoke_agent_path=Non
     if backend == "offline-docker":
         ctrl["environment"].pop("type")
         ctrl["environment"]["import_path"] = "horizonrsi.offline_docker:OfflineDockerEnvironment"
+    if skip_verification:
+        ctrl["verifier"] = {"disable": True}
     trial = await Trial.create(TrialConfig.model_validate(ctrl))
-    if tools_dir:
+    if tools_dir or stage_inputs:
         setup = trial.agent.setup
         async def setup_with_local_tools(environment):
             # A small, externally staged Debian tool bundle for offline images.
-            for i, package in enumerate(sorted(Path(tools_dir).glob("*.deb"))):
+            for i, package in enumerate(sorted(Path(tools_dir).glob("*.deb")) if tools_dir else []):
                 destination = f"/tmp/horizonrsi-agent-tool-{i}.deb"
                 await environment.upload_file(package, destination)
                 answer = await environment.exec(f"dpkg-deb -x {destination} /", user="root")
@@ -168,6 +171,8 @@ async def execute(folder, task_dir, record, conf, relay, *, smoke_agent_path=Non
             answer = await environment.exec("tmux -V && asciinema --version", user="root")
             if answer.return_code:
                 raise RuntimeError("Offline agent tools do not run on this image")
+            if stage_inputs:
+                await stage_inputs(environment)
             return await setup(environment)
         trial.agent.setup = setup_with_local_tools
     original = trial.agent.run
@@ -180,7 +185,7 @@ async def execute(folder, task_dir, record, conf, relay, *, smoke_agent_path=Non
         async def stop_work():
             if record["run_kind"] in ("oracle","nop"):
                 return
-            reply = await environment.exec("python3 -c " + shlex.quote(QUIESCE), user="root", timeout_sec=12)
+            reply = await environment.exec("python3 -I -c " + shlex.quote(QUIESCE), user="root", timeout_sec=12)
             if reply.return_code != 0:
                 raise RuntimeError("Could not quiesce researcher processes before grading")
         return await with_deadline(original,record["budget_seconds"],clock,instruction,environment,context,stop_work)
@@ -188,6 +193,8 @@ async def execute(folder, task_dir, record, conf, relay, *, smoke_agent_path=Non
 
     async def collect_workspace(_event):
         environment = trial.agent_environment
+        if collect_frozen and clock.get("collection_boundary_ok"):
+            await collect_frozen(environment)
         if smoke_agent_path and boundary_probe_seconds:
             # Delay collection past the scripted detached writer in the regression fixture.
             await asyncio.sleep(boundary_probe_seconds)

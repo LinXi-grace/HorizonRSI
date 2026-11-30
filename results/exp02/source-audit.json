@@ -1,0 +1,56 @@
+[
+  {
+    "task": "mri-harmonization",
+    "pack_sha256": "6399578992133b72674c0775f756b807ce398b5a7bb1aaa0a44bdcd05a4e611b",
+    "scanned_files": 4,
+    "scanned_text_pdf_or_table_header": 4,
+    "compared_targets": 6,
+    "exact_file_matches": [],
+    "flagged_plaintext": []
+  },
+  {
+    "task": "eeg-erp-recovery",
+    "pack_sha256": "ad5f35f8b6be7fab1329e3fc6776ca995fcbc10d4ac9c216755e12e63d3bc427",
+    "scanned_files": 8,
+    "scanned_text_pdf_or_table_header": 7,
+    "compared_targets": 6,
+    "exact_file_matches": [],
+    "flagged_plaintext": []
+  },
+  {
+    "task": "clinical-metadata-recovery",
+    "pack_sha256": "b24d0cde4a41235a227f7b4a30c024f599658f4eced96c2616b233617ead2002",
+    "scanned_files": 6,
+    "scanned_text_pdf_or_table_header": 5,
+    "compared_targets": 6,
+    "exact_file_matches": [],
+    "flagged_plaintext": []
+  },
+  {
+    "task": "variable-star-vetting",
+    "pack_sha256": "a8787de0f0321cd6e06cede248f9b992fc985da0165b6efe64eb66bdabce1057",
+    "scanned_files": 15,
+    "scanned_text_pdf_or_table_header": 7,
+    "compared_targets": 6,
+    "exact_file_matches": [],
+    "flagged_plaintext": []
+  },
+  {
+    "task": "internal-tide-flux",
+    "pack_sha256": "d5ed4cf798e30306256d6316ba5f5f54af48114901ed59c621c7e801eb51596f",
+    "scanned_files": 7,
+    "scanned_text_pdf_or_table_header": 7,
+    "compared_targets": 6,
+    "exact_file_matches": [],
+    "flagged_plaintext": []
+  },
+  {
+    "task": "iod-mode-separation",
+    "pack_sha256": "274b43c799269bbc80202d0bb6b220f731fd98d3d62e776b8b120b5bfdb43612",
+    "scanned_files": 6,
+    "scanned_text_pdf_or_table_header": 6,
+    "compared_targets": 6,
+    "exact_file_matches": [],
+    "flagged_plaintext": []
+  }
+]

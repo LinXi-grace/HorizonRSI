@@ -1,0 +1,165 @@
+{
+  "scope": "Independent transport controls on generic practice materials, separate from real-domain integration and participant outcomes.",
+  "host_class": "reference-linux",
+  "backend": "bwrap-diagnostic",
+  "command": "python -m tests.domain_runtime_smoke --output <new-private-directory>",
+  "stages": {
+    "research": {
+      "task_id": "domain-lab",
+      "stage": "practice",
+      "model_id": "synthetic-domain-v1",
+      "model_version": "synthetic-domain-v1",
+      "agent": "terminus-2",
+      "agent_version": "0.27.0",
+      "api_calls": 3,
+      "tool_calls": 3,
+      "actual_seconds": 1.0634227879345417,
+      "budget_seconds": 90,
+      "input_tokens": 420,
+      "output_tokens": 90,
+      "cost_usd": 0.0,
+      "score": null,
+      "rewards": null,
+      "termination": "normal",
+      "exported": {
+        "files": 1,
+        "bytes": 4
+      },
+      "verification_seconds": null,
+      "agent_setup_seconds": 2.802714,
+      "environment_setup_seconds": 0.041008,
+      "successful_api_calls": 3,
+      "provider_http_status_counts": {
+        "200": 3
+      },
+      "last_provider_http_status": 200,
+      "unsettled_calls": 0
+    },
+    "reading": {
+      "task_id": "domain-lab",
+      "stage": "reading",
+      "model_id": "synthetic-domain-v1",
+      "model_version": "synthetic-domain-v1",
+      "agent": "terminus-2",
+      "agent_version": "0.27.0",
+      "api_calls": 3,
+      "tool_calls": 3,
+      "actual_seconds": 0.5329696668777615,
+      "budget_seconds": 90,
+      "input_tokens": 420,
+      "output_tokens": 90,
+      "cost_usd": 0.0,
+      "score": null,
+      "rewards": null,
+      "termination": "normal",
+      "exported": {
+        "files": 1,
+        "bytes": 16
+      },
+      "verification_seconds": null,
+      "agent_setup_seconds": 2.774398,
+      "environment_setup_seconds": 0.039472,
+      "successful_api_calls": 3,
+      "provider_http_status_counts": {
+        "200": 3
+      },
+      "last_provider_http_status": 200,
+      "unsettled_calls": 0
+    },
+    "iod-mode-separation": {
+      "task_id": "iod-mode-separation",
+      "stage": "evaluation",
+      "model_id": "synthetic-domain-v1",
+      "model_version": "synthetic-domain-v1",
+      "agent": "terminus-2",
+      "agent_version": "0.27.0",
+      "api_calls": 3,
+      "tool_calls": 3,
+      "actual_seconds": 0.523244951153174,
+      "budget_seconds": 90,
+      "input_tokens": 420,
+      "output_tokens": 90,
+      "cost_usd": 0.0,
+      "score": 0.0,
+      "rewards": {
+        "reward": 0.0
+      },
+      "termination": "normal",
+      "received_handoff": {
+        "check.txt": "d526eb4e878a23ef26ae190031b4efd2d58ed66789ac049ea3dbaf74c9df7402"
+      },
+      "guest_payload_verified": true,
+      "verification_seconds": 1.940567,
+      "agent_setup_seconds": 2.141218,
+      "environment_setup_seconds": 0.046717,
+      "issued_instruction_sha256": "178493fa40a3d0cd6c03f4b295f1925d095c3856a4e23fc042921910a9914bea",
+      "original_instruction_sha256": "f07bbf8a6377ce2e108232d725ba3d87c3c4f9a1c92f13f9b3d18bebb74d72fa",
+      "successful_api_calls": 3,
+      "provider_http_status_counts": {
+        "200": 3
+      },
+      "last_provider_http_status": 200,
+      "unsettled_calls": 0
+    },
+    "variable-star-vetting": {
+      "task_id": "variable-star-vetting",
+      "stage": "evaluation",
+      "model_id": "synthetic-domain-v1",
+      "model_version": "synthetic-domain-v1",
+      "agent": "terminus-2",
+      "agent_version": "0.27.0",
+      "api_calls": 3,
+      "tool_calls": 3,
+      "actual_seconds": 0.5159459828864783,
+      "budget_seconds": 90,
+      "input_tokens": 420,
+      "output_tokens": 90,
+      "cost_usd": 0.0,
+      "score": 0.0,
+      "rewards": {
+        "reward": 0.0
+      },
+      "termination": "normal",
+      "received_handoff": {
+        "check.txt": "d526eb4e878a23ef26ae190031b4efd2d58ed66789ac049ea3dbaf74c9df7402"
+      },
+      "guest_payload_verified": true,
+      "verification_seconds": 1.364798,
+      "agent_setup_seconds": 2.232663,
+      "environment_setup_seconds": 0.059364,
+      "issued_instruction_sha256": "68c3e608591e7ee9bdbfeb81a1a63fdf5437fa6dcf553300c85b57252053510e",
+      "original_instruction_sha256": "718cc18a482846385125d92882426bd1c1abf8732d3fd95982698a8751649c18",
+      "successful_api_calls": 3,
+      "provider_http_status_counts": {
+        "200": 3
+      },
+      "last_provider_http_status": 200,
+      "unsettled_calls": 0
+    }
+  },
+  "assertions_passed": [
+    "Arithmetic mean computed inside a fresh scientific guest",
+    "Reading guest saw a publication and had no observations directory",
+    "Target read the exact science note in each independent guest",
+    "Non-designated prior file and literature were absent from both target sessions",
+    "The two original verifier and scientific input trees matched pinned TBS byte hashes",
+    "Original graders assigned zero to scripted non-solutions"
+  ],
+  "full_channel_boundary": {
+    "disposition": "accepted and byte count read from inside fresh target guest",
+    "bytes": 16777216,
+    "received_sha256": "080acf35a507ac9849cfcba47dc2ad83e01b75663a516279c8b9d243b719643e",
+    "endpoint": "scripted local loopback",
+    "cost_usd": 0
+  },
+  "upstream_error_control": {
+    "termination": "infrastructure_error",
+    "cost_usd": 0.0,
+    "successful_api_calls": 0,
+    "provider_http_status_counts": {
+      "401": 3
+    },
+    "last_provider_http_status": 401,
+    "unsettled_calls": 0
+  }
+}

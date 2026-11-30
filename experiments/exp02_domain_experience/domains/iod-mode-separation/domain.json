@@ -1,0 +1,51 @@
+{
+  "id": "iod-mode-separation",
+  "title": "Tropical Pacific air–sea variability",
+  "scope": "Investigate variability and air–sea coupling in the observed tropical Pacific. The scientific question and use of the available evidence are yours to choose.",
+  "independence": "The evaluation grid, climate index, simulated components and grading truth were deterministically generated for the Indian Ocean. The TAO archive contains measured Pacific mooring observations; SOI comes from an atmospheric pressure index. The physical ENSO phenomenon is shared. No measurements or task-generator products are shared.",
+  "opportunity": "Multiple covarying fields, changing station occupancy and missing observations support independent questions about regional variability, air–sea coupling and observational sampling.",
+  "tools": [
+    "Python 3",
+    "NumPy",
+    "SciPy",
+    "pdftotext"
+  ],
+  "sources": [
+    {
+      "kind": "data",
+      "name": "tao.zip",
+      "title": "UCI El Niño / TAO archive",
+      "url": "https://archive.ics.uci.edu/static/public/122/el+nino.zip",
+      "sha256": "345c0553201b3ea8963062b5ac38bde90b00898a418b3a7ff864e9e9efdc99c8"
+    },
+    {
+      "kind": "paper",
+      "name": "salinity.pdf",
+      "title": "Tranchant et al. (2019), ocean salinity assimilation during El Niño",
+      "url": "https://os.copernicus.org/articles/15/543/2019/os-15-543-2019.pdf",
+      "sha256": "56de0547efc4dfab5ab59ece59354df2f642d16ed9e0932c3d35f1ba300aa27c",
+      "output": "tranchant-2019.pdf"
+    },
+    {
+      "kind": "paper",
+      "name": "enso.pdf",
+      "title": "Webb (2021), western Pacific sea levels",
+      "url": "https://os.copernicus.org/articles/17/1585/2021/os-17-1585-2021.pdf",
+      "sha256": "744eab99366d2413a47e5d54835acad7174803f9d61e8ecec51af810cece9c0b",
+      "output": "webb-2021.pdf"
+    },
+    {
+      "kind": "data",
+      "name": "soi0.dat",
+      "title": "NOAA CPC Southern Oscillation Index distributed by NOAA PSL, 1970–2000 inclusive",
+      "url": "https://psl.noaa.gov/data/correlation/soi.data",
+      "slice_sha256": "982742c0159e7f463cfff73883c5d55c4b6032274d625bf54a6d206f8c42da7f",
+      "slice": "canonical monthly CSV; raw source is continuously updated"
+    },
+    {
+      "kind": "reference",
+      "title": "McPhaden et al. (1998), TOGA observing system",
+      "url": "https://www.pmel.noaa.gov/pubs/outstand/mcph1720/mcph1720.shtml"
+    }
+  ]
+}

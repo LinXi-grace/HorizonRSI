@@ -1,0 +1,28 @@
+{
+  "kind": "independent-data integrity and scientific affordance check",
+  "photometry_files": {
+    "I": 4931,
+    "V": 4709
+  },
+  "catalog": {
+    "F": {
+      "catalog_rows": 2754,
+      "usable": 2750,
+      "spearman_period_mean_i": -0.9368670195174007
+    },
+    "1O": {
+      "catalog_rows": 1800,
+      "usable": 1800,
+      "spearman_period_mean_i": -0.9344455833381771
+    }
+  },
+  "chronological_predictions": {
+    "eligible_stars": 48,
+    "selected_stars": 48,
+    "split_fraction": 0.65,
+    "error": "median across stars of held-out mean absolute magnitude error",
+    "constant": 0.10221260497785928,
+    "catalogue_period": 0.023188932046349565,
+    "shuffled_times": 0.1062350641356112
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "eeg-erp-recovery",
+  "title": "Event-related scalp potentials in visual recognition",
+  "scope": "Investigate human scalp EEG signals elicited by visual stimuli.",
+  "role": "candidate",
+  "tools": [
+    "Python standard library",
+    "NumPy",
+    "SciPy",
+    "pdftotext"
+  ],
+  "independence_audit": "SUNY object-recognition EEG (UCI) vs Brain Invaders BI2013a from MOABB. Different acquisition, participant collections, stimulus paradigm and file formats. Practice uses original recordings without task-author modifications.",
+  "sources": [
+    {
+      "title": "SUNY archive, UCI original TRAIN distribution",
+      "url": "https://kdd.ics.uci.edu/databases/eeg/SMNI_CMI_TRAIN.tar.gz",
+      "sha256": "755746fb5137bad3ba3d6734107bd62353426e7201d401154e07233b303df31b",
+      "path": "data/object_recognition.tar.gz"
+    },
+    {
+      "title": "Original UCI data documentation",
+      "url": "https://kdd.ics.uci.edu/databases/eeg/eeg.data.html",
+      "sha256": "0bdab11df181594f2b9ed449e1e9ac39a9179ba5a846d6777d888e6d930fbb8a",
+      "path": "data/description.html"
+    },
+    {
+      "title": "Original SUNY study, DOI 10.1016/0361-9230(95)02023-5",
+      "url": "https://www.downstate.edu/research/centers-departments/henri-begleiter-neurodynamics-laboratory/_documents/pdf/1995-Zhang-Event%20related%20potentials%20during%20object%20recognition%20tasks.pdf",
+      "sha256": "77e20806be9275b59f6d46c80e0954357595ebcac683470fc9f5ac55b090ac10",
+      "path": "literature/Zhang_etal_1995.pdf"
+    },
+    {
+      "title": "ERP CORE resource and methods, CC BY 4.0",
+      "url": "https://www.emilykappenman.org/wp-content/uploads/2021/07/Kappenman-et-al_2021_NeuroImage_ERP-CORE-An-open-resource-for-human-event-related-potential-research.pdf",
+      "sha256": "1bd34cc7718e94d205ce889f3f54dcf9850b0061200b0b25c9c82010717bc1ce",
+      "path": "literature/Kappenman_etal_2021.pdf"
+    }
+  ]
+}

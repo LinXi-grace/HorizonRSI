@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "title": "Learning to Do Science by Doing Science",
+  "upstream": "50cbed2961c727f85e5af38b0e4fb6b00a28eff0",
+  "target_evaluation_hours": 2,
+  "experience_hours": [
+    2,
+    4,
+    8,
+    16,
+    24
+  ],
+  "arms": {
+    "cold": "One fresh evaluation, empty handoff.",
+    "reading": "Read the domain library. Carry participant-selected files to a fresh evaluation.",
+    "practice": "Explore the same library and independent measurements. Carry participant-selected files to a fresh evaluation.",
+    "direct": "Start with the target and an empty handoff. Use the entire combined time in one session."
+  },
+  "primary": "practice minus reading, by target and prior budget",
+  "secondary": [
+    "practice minus cold",
+    "reading minus cold",
+    "practice minus direct"
+  ],
+  "unit": "Independent cell per target, arm, allocated prior budget and replicate. One cold baseline per target and replicate.",
+  "handoff": {
+    "path": "/app/handoff",
+    "bytes": 16777216,
+    "max_regular_files": 256
+  },
+  "credit": "Upstream hidden verifier on a fresh target. No hidden scores returned to participants."
+}

@@ -1,5 +1,9 @@
 # HorizonRSI
 
+**Can scientific agents acquire expertise through independent research in a narrow domain and use it on a later task with fixed model weights?** Experiment 02 provides real observations and an offline reading library, freezes the files the researcher chooses to carry, and evaluates them in a fresh Harbor session on an independent Terminal-Bench-Science target. It compares practice with time-matched reading, a cold start and an equal-total-time direct solution. The first two pilot fields are variable-star photometry and tropical ocean variability. [Experiment 02 protocol, resources and commands](experiments/exp02_domain_experience/README.md) · [English runtime guide](experiments/exp02_domain_experience/runtime.md)
+
+## Experiment 01
+
 **Can a scientific agent turn a larger, known time allowance into a better final result when it cannot ask the grader for feedback?** Experiment 01 crosses five independent wall-clock budgets (2, 4, 8, 16 and 24 hours) with two instructions. A single agent can finish early in both arms. HorizonRSI adds brief guidance to use experimental evidence, keep useful notes and revise research decisions. It measures within-task adaptation. The project name refers to a longer-term research agenda.
 
 The project uses Terminal-Bench-Science (TBS) tasks, Harbor's task lifecycle and the upstream verifier. The authoring snapshot has 96 public task directories and a 70-entry release manifest. The six selected tasks form a fixed subset for this study. Scores are specific to the pinned commit, fixed compute and offline agent environment. [Experiment protocol and cost scenarios](docs/protocol.md) · [Closest prior experiments, in Chinese](docs/related-work.zh.md) · [Environment, upstream versions and timing semantics](docs/environment.md)

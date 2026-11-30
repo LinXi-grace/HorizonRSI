@@ -1,0 +1,81 @@
+{
+  "id": "variable-star-vetting",
+  "title": "Stellar pulsation in irregularly sampled optical photometry",
+  "scope": "Investigate the photometric variability of pulsating stars using optical survey observations.",
+  "role": "pilot",
+  "tools": [
+    "Python standard library",
+    "NumPy",
+    "SciPy",
+    "pdftotext"
+  ],
+  "independence_audit": "OGLE-IV observes Cepheids in the Small Magellanic Cloud. ZTF observations at Palomar cannot cover the declinations of these stars. Instruments, stars and passbands differ. The evaluation class list does not include classical Cepheids. Transfer can concern morphology and irregular sampling.",
+  "sources": [
+    {
+      "title": "OGLE-IV I/V time series",
+      "url": "https://www.astrouw.edu.pl/ogle/ogle4/OCVS/smc/cep/phot.tar.gz",
+      "sha256": "11124dcfb337920dc0cb6510cef19340324e41b2d9fcf353475afad842356f8b",
+      "path": "data/phot.tar.gz"
+    },
+    {
+      "title": "Fundamental mode catalogue",
+      "url": "https://www.astrouw.edu.pl/ogle/ogle4/OCVS/smc/cep/cepF.dat",
+      "sha256": "fdca9c74b6ccdc9d8bc412de353b0b95b68453c6f23b1ecc483273e08613a024",
+      "path": "data/cepF.dat"
+    },
+    {
+      "title": "First overtone catalogue",
+      "url": "https://www.astrouw.edu.pl/ogle/ogle4/OCVS/smc/cep/cep1O.dat",
+      "sha256": "ad2ae83c5244a30ac7ef1c46cc1c99b7317c47f8ef87cad34f7084709dc81e23",
+      "path": "data/cep1O.dat"
+    },
+    {
+      "title": "Object identifiers and mode classes",
+      "url": "https://www.astrouw.edu.pl/ogle/ogle4/OCVS/smc/cep/ident.dat",
+      "sha256": "9467eeaff8344070f880182065ef9c92eebd1f57c1ac439a011a1b9892d9158d",
+      "path": "data/ident.dat"
+    },
+    {
+      "title": "Survey release schema",
+      "url": "https://www.astrouw.edu.pl/ogle/ogle4/OCVS/smc/cep/README",
+      "sha256": "caa89403db460ecde7362a480acbc4453ff5d3f55699a0a27322335b00f22acb",
+      "path": "data/OGLE_README.txt"
+    },
+    {
+      "title": "Additional pulsation mode catalogue",
+      "url": "https://www.astrouw.edu.pl/ogle/ogle4/OCVS/smc/cep/cep2O.dat",
+      "sha256": "d94ce329184fcfc6ef389010a217a6b5a957e60894ccaa35c5b5d2c8b7c226c6",
+      "path": "data/cep2O.dat"
+    },
+    {
+      "title": "Additional pulsation mode catalogue",
+      "url": "https://www.astrouw.edu.pl/ogle/ogle4/OCVS/smc/cep/cepF1O.dat",
+      "sha256": "eee3f92653724c74b935956c76cefff25cd53f98df8e2155b64466a52873d376",
+      "path": "data/cepF1O.dat"
+    },
+    {
+      "title": "Additional pulsation mode catalogue",
+      "url": "https://www.astrouw.edu.pl/ogle/ogle4/OCVS/smc/cep/cep1O2O.dat",
+      "sha256": "577fb8afe6c085bd78ed7018342a22b6b8d9caaaacf43b83ea797877b76aa592",
+      "path": "data/cep1O2O.dat"
+    },
+    {
+      "title": "Additional pulsation mode catalogue",
+      "url": "https://www.astrouw.edu.pl/ogle/ogle4/OCVS/smc/cep/cep1O2O3O.dat",
+      "sha256": "1694816010456406e9ec7614db79842c384f069ee8ed92c36daf235b307e2bc5",
+      "path": "data/cep1O2O3O.dat"
+    },
+    {
+      "title": "Survey paper, arXiv:1601.01318v2",
+      "url": "https://arxiv.org/pdf/1601.01318",
+      "sha256": "1fb1a68eb1ba301e45a34118090ea7e57486702f3d674862ab8d85d53094c2b0",
+      "path": "literature/Soszynski_etal_2015.pdf"
+    },
+    {
+      "title": "Astronomical time-series methods, arXiv:1703.09824",
+      "url": "https://arxiv.org/pdf/1703.09824",
+      "sha256": "fe8c5ea41f02dcfdd889d9301b926863ab82eb396882b68dbdd32b68ddcea886",
+      "path": "literature/VanderPlas_2018.pdf"
+    }
+  ]
+}

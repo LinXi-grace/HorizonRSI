@@ -1,0 +1,37 @@
+{
+  "id": "mri-harmonization",
+  "title": "Site variability in structural brain MRI",
+  "scope": "Investigate between-site variation and measurement quality in structural MRI. The scientific question and use of the available evidence are yours to choose.",
+  "independence": "Evaluation uses quantitative ON-Harmony traveling-heads phenotypes. Practice uses the separately acquired ABIDE MRIQC image-quality metrics and expert ratings from MRIQC v0.15.2. These are independent collections with different feature types and acquisition studies. Individual identity overlap cannot be formally tested from the anonymized releases.",
+  "opportunity": "Cross-site differences and rater disagreement can both be studied. The cross-sectional design constrains inference about within-person reliability.",
+  "tools": [
+    "Python 3",
+    "NumPy",
+    "SciPy",
+    "pdftotext"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "name": "mriqc.pdf",
+      "title": "Esteban et al. (2017), MRIQC",
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0184661&type=printable",
+      "sha256": "fdb800624d84af718b07799426441c128211e9444c0d2239da87772cbded7ddc",
+      "output": "esteban-2017.pdf"
+    },
+    {
+      "kind": "data",
+      "name": "abide.csv",
+      "title": "MRIQC v0.15.2 ABIDE anatomical image quality metric table",
+      "url": "https://raw.githubusercontent.com/nipreps/mriqc/0.15.2/mriqc/data/csv/x_abide.csv",
+      "sha256": "9c76b755e3620f4b511ffc4d80c9ec6a152b507beaabdf836862d3ae6e873edb"
+    },
+    {
+      "kind": "data",
+      "name": "labels.csv",
+      "title": "MRIQC v0.15.2 ABIDE expert quality ratings and site labels",
+      "url": "https://raw.githubusercontent.com/nipreps/mriqc/0.15.2/mriqc/data/csv/y_abide.csv",
+      "sha256": "ff64acc590702c1ca91891abdf0885eb51d3acad0287ec1e84ed9711e2ec370b"
+    }
+  ]
+}

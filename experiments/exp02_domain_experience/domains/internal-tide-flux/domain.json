@@ -1,0 +1,56 @@
+{
+  "id": "internal-tide-flux",
+  "title": "Coastal tides and tidal currents",
+  "scope": "Investigate the variability of water levels and currents in coastal records. The scientific question and use of the available evidence are yours to choose.",
+  "independence": "The evaluation records are synthetic slope-mooring observations with generated stratification, depth-dependent currents and tides. Independent coastal station observations come from NOAA stations 8452660, 8443970 and ca0101. The field material transfers skills in tidal signal separation; it cannot reproduce the simulated internal-wave field.",
+  "opportunity": "Changes in amplitude and phase among stations, differences in velocity sampled by range bin, and the impact of observation windows are distinct scientific opportunities.",
+  "tools": [
+    "Python 3",
+    "NumPy",
+    "SciPy",
+    "pdftotext"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "name": "tides.pdf",
+      "title": "Boesch and Müller-Navarra (2019), tidal constituents",
+      "url": "https://os.copernicus.org/articles/15/1363/2019/os-15-1363-2019.pdf",
+      "sha256": "8d3cc16c504c07777947f1e0d5a1b1a89bb7690852fbe7c0d5d44296871f170c",
+      "output": "boesch-2019.pdf"
+    },
+    {
+      "kind": "data",
+      "name": "newport.csv",
+      "title": "Newport hourly verified water level, 2021",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=hourly_height&station=8452660&datum=MSL&units=metric&time_zone=gmt&begin_date=20210101&end_date=20211231&format=csv",
+      "sha256": "ecfd5f0b4ee0c7cb0e7e2054855a310148a194d1e56f27e56962a8c1a1c62b1b"
+    },
+    {
+      "kind": "data",
+      "name": "boston.csv",
+      "title": "Boston hourly verified water level, 2021",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=hourly_height&station=8443970&datum=MSL&units=metric&time_zone=gmt&begin_date=20210101&end_date=20211231&format=csv",
+      "sha256": "85e98b044d3e7c44aa8ea6059f99f55488aaabf845be999e0d9d525e6e56bc7e"
+    },
+    {
+      "kind": "data",
+      "name": "canal.csv",
+      "title": "Cape Cod Canal observed current, March 2021, bin 2",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=currents&station=ca0101&bin=2&units=metric&time_zone=gmt&begin_date=20210301&end_date=20210331&format=csv",
+      "sha256": "40b7a64e99e8f544afbfeab56e44a8df0fd27a9532a4d5e3f7e761473c354796"
+    },
+    {
+      "kind": "data",
+      "name": "canal14.csv",
+      "title": "Cape Cod Canal observed current, March 2021, bin 14",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=currents&station=ca0101&bin=14&units=metric&time_zone=gmt&begin_date=20210301&end_date=20210331&format=csv",
+      "sha256": "0e929ed2c63478c376acb278ef10b7be0ff7c60b160b77c03758053e36d8020c"
+    },
+    {
+      "kind": "reference",
+      "title": "NOAA CO-OPS data and field definitions",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "source": "GSE8671",
+  "probe_sets": 54675,
+  "biopsies": 64,
+  "complete_patient_pairs": 32,
+  "finite_measurements": 3499200
+}

@@ -1,0 +1,14 @@
+{
+  "source": "UCI SUNY SMNI TRAIN",
+  "participants": 20,
+  "trials_by_recorded_condition": {
+    "S1 obj": 200,
+    "S2 nomatch": 200,
+    "S2 match": 200
+  },
+  "sampling_hz": 256,
+  "fully_parsed_example_shape": [
+    64,
+    256
+  ]
+}

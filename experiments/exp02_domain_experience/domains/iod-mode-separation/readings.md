@@ -1,0 +1,7 @@
+# Tropical Pacific air–sea variability
+
+The two accompanying papers are complete publisher PDFs. Their figures, references, author attributions and licences are retained. `pdftotext -layout FILE.pdf -` prints their text offline.
+
+* Webb (2021) examines the sea-level evolution preceding large eastern Pacific warm events using observations and a numerical model. The paper connects patterns across several Pacific regions and discusses the sensitivity of the reconstruction to the available winds. The sensor coverage of historical events matters when comparing them. [Ocean Science, DOI 10.5194/os-17-1585-2021](https://doi.org/10.5194/os-17-1585-2021).
+* Tranchant, Remy, Greiner and Legalloudec (2019) compared two ocean assimilation runs during the 2015 event. They used several observing platforms to assess salinity, including moorings at different positions relative to the salinity front. Salinity measurements and 2015 are outside the supplied buoy archive. [Ocean Science, DOI 10.5194/os-15-543-2019](https://doi.org/10.5194/os-15-543-2019).
+* McPhaden et al. (1998) describe how successive deployments and observing systems established tropical ocean coverage during TOGA. The observing network changed over time. Early and late observations need not represent the same locations. This bibliographic note accompanies the two full papers. [NOAA PMEL](https://www.pmel.noaa.gov/pubs/outstand/mcph1720/mcph1720.shtml).

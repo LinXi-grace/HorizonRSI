@@ -1,0 +1,33 @@
+{
+  "kind": "adaptive scripted participant, actual guest measurements, no paid model",
+  "practice_data": "OGLE-IV Small Magellanic Cloud Cepheid catalogs, F and 1O",
+  "resource_lock_sha256": "a8787de0f0321cd6e06cede248f9b992fc985da0165b6efe64eb66bdabce1057",
+  "budget_seconds_per_stage": 90,
+  "branch_threshold_days": 1.5,
+  "runs": [
+    {
+      "catalog": "cepF.dat",
+      "median_period_days": 1.94426905,
+      "question": "median_amplitude_of_longer_half_mag",
+      "value": 0.532,
+      "practice_api_calls": 4,
+      "evaluation_api_calls": 3,
+      "frozen_manifest_sha256": "cc84747ce6c49b3386c7756ccd7bd8c7e298aae59c6f836fcfd7cbbd7d2be4d9",
+      "verified_note_sha256": "652716b061c55221ddab7973e3f80dad8f003c05b675de270ab74e36731a8c55",
+      "native_target_reward": 0.0
+    },
+    {
+      "catalog": "cep1O.dat",
+      "median_period_days": 1.25662555,
+      "question": "fraction_within_0.15_cycles_per_day_of_daily_sampling",
+      "value": 0.25888889,
+      "practice_api_calls": 4,
+      "evaluation_api_calls": 3,
+      "frozen_manifest_sha256": "a345242c0e802195d3b3087e988c46def6a6862dfe22a0f2dc14db06930e0021",
+      "verified_note_sha256": "7ae974cc1fd3282d2824439c3aa6bd47721235e5b007e320aecd3a68331b9671",
+      "native_target_reward": 0.0
+    }
+  ],
+  "api_cost_usd": 0,
+  "target_action": "read frozen finding; omit target answer (negative grading control)"
+}

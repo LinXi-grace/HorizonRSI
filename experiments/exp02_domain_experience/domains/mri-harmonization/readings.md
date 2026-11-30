@@ -1,0 +1,3 @@
+# Between-site variation in structural MRI
+
+Esteban and colleagues (2017) evaluated automated quality assessment using human ratings and image-derived metrics across multiple imaging sites. Their design explicitly separated how a rule performed on familiar acquisitions from how well it travelled to other sites. Human raters could disagree about intermediate-quality images. The authors discuss sampling and scanner/site effects and show the limits of a classifier trained on one acquisition distribution. The original PLOS ONE paper is available in full in this directory under its Creative Commons Attribution licence. [MRIQC study](https://doi.org/10.1371/journal.pone.0184661).

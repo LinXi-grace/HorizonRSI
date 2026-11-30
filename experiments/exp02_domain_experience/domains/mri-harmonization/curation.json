@@ -1,0 +1,15 @@
+{
+  "method": "Content-identical second materialization from verified downloads. pdftotext and NumPy probes executed inside the offline domain-lab Bubblewrap guest with read-only participant inputs.",
+  "files": 4,
+  "data_probe": {
+    "images": 1101,
+    "sites": 17,
+    "site_median_contrast_to_noise_range": [
+      1.571,
+      4.739
+    ],
+    "paired_raters_1_2": 99,
+    "exact_agreements": 57
+  },
+  "interpretation": "Feasibility observation on practice materials. This probe is not available inside participant sessions and does not estimate agent transfer performance."
+}

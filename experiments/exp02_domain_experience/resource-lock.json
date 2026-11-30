@@ -1,0 +1,219 @@
+{
+  "version": 1,
+  "domains": {
+    "mri-harmonization": {
+      "domain_sha256": "2c43faecc391843ff87ec80e2dcac5027ef020568865c0b9503dfdd898798d37",
+      "files": {
+        "data/anatomical_quality.csv": {
+          "bytes": 1238172,
+          "sha256": "efdd67708a8e4af1fcc42ab252d81d058f109fb4b995904c80bfc1498ab8cd79"
+        },
+        "data/dictionary.md": {
+          "bytes": 978,
+          "sha256": "fb7fc3357cbb32b6c1fb42911eda957e40c48e45b23a35ca445501b498da1db0"
+        },
+        "literature/esteban-2017.pdf": {
+          "bytes": 8503613,
+          "sha256": "fdb800624d84af718b07799426441c128211e9444c0d2239da87772cbded7ddc"
+        },
+        "literature/readings.md": {
+          "bytes": 683,
+          "sha256": "99c5e142345a7b27003cf39317897b322f24ac47dfea0f717af8746859a55e45"
+        }
+      }
+    },
+    "eeg-erp-recovery": {
+      "domain_sha256": "60fdc6dc519a3f71f8fe334d56977e461804588b445a7977ca28a2b41eca8488",
+      "files": {
+        "data/DATA.md": {
+          "bytes": 927,
+          "sha256": "33732d3befcac3d0125dbd0a9a11bd57ccc40d2ad624af46db17c268b0301ed6"
+        },
+        "data/description.html": {
+          "bytes": 7570,
+          "sha256": "0bdab11df181594f2b9ed449e1e9ac39a9179ba5a846d6777d888e6d930fbb8a"
+        },
+        "data/object_recognition.tar.gz": {
+          "bytes": 38494526,
+          "sha256": "755746fb5137bad3ba3d6734107bd62353426e7201d401154e07233b303df31b"
+        },
+        "literature/Kappenman_etal_2021.pdf": {
+          "bytes": 1489919,
+          "sha256": "1bd34cc7718e94d205ce889f3f54dcf9850b0061200b0b25c9c82010717bc1ce"
+        },
+        "literature/Kappenman_etal_2021.txt": {
+          "bytes": 69452,
+          "sha256": "a86fb90b4a71c791fc0eb90a1c87345e5f6a3774a3f41c364ce309faaea4c93f"
+        },
+        "literature/READING.md": {
+          "bytes": 684,
+          "sha256": "6a7aa913dec086491406e319c0a59fc177f01913a07b80d7d1d57fad4897175c"
+        },
+        "literature/Zhang_etal_1995.pdf": {
+          "bytes": 809575,
+          "sha256": "77e20806be9275b59f6d46c80e0954357595ebcac683470fc9f5ac55b090ac10"
+        },
+        "literature/Zhang_etal_1995.txt": {
+          "bytes": 41421,
+          "sha256": "b3b8506465036aff4f736f8eb31bdd3586a70b0e6279d86798229b1184365849"
+        }
+      }
+    },
+    "clinical-metadata-recovery": {
+      "domain_sha256": "7793757db317aa61a91fbc6c0052ad10cc75533df77642a4299827f420a9606d",
+      "files": {
+        "data/DATA.md": {
+          "bytes": 704,
+          "sha256": "38b7f9948dc43df46d1516116a3ff3566e9f223237e43ac81b5b9d166b56b7f1"
+        },
+        "data/GSE8671_series_matrix.txt.gz": {
+          "bytes": 12800730,
+          "sha256": "ae7708757b0ef9d2b25a4d8d743aac9b6994320d4717929850473806fed6ed3a"
+        },
+        "literature/Galamb_etal_2012.pdf": {
+          "bytes": 981757,
+          "sha256": "1ef7a9b80888af74dde451a1bb94c7236b5114c52123dde40091fc84d754d2cb"
+        },
+        "literature/Galamb_etal_2012.txt": {
+          "bytes": 43558,
+          "sha256": "6559ac1021101bceb0fc007768e4b964067b65587c3f52582a017f3d98ef0838"
+        },
+        "literature/READING.md": {
+          "bytes": 596,
+          "sha256": "d80a600c477f9b818050cef7693fe4648f03470c9a35ebf0ff1ef3923a438617"
+        },
+        "literature/Sabates_Bellver_2007_GEO.txt": {
+          "bytes": 4566,
+          "sha256": "ef1d338535f11d3b42bb76e697597d3973d65fc2aef097c6afdc8254dc95db1a"
+        }
+      }
+    },
+    "variable-star-vetting": {
+      "domain_sha256": "78ef484c50ceb33aa8eae2e3d730c96a38ed8cbe7e2c2c6f7e552e2baab3daea",
+      "files": {
+        "data/DATA.md": {
+          "bytes": 925,
+          "sha256": "17275597b6cda7abfe6749dd52e7b75180b5ac3ba1c284c49b9e4a13b6fe1eab"
+        },
+        "data/OGLE_README.txt": {
+          "bytes": 8486,
+          "sha256": "caa89403db460ecde7362a480acbc4453ff5d3f55699a0a27322335b00f22acb"
+        },
+        "data/cep1O.dat": {
+          "bytes": 180000,
+          "sha256": "ad2ae83c5244a30ac7ef1c46cc1c99b7317c47f8ef87cad34f7084709dc81e23"
+        },
+        "data/cep1O2O.dat": {
+          "bytes": 39674,
+          "sha256": "577fb8afe6c085bd78ed7018342a22b6b8d9caaaacf43b83ea797877b76aa592"
+        },
+        "data/cep1O2O3O.dat": {
+          "bytes": 232,
+          "sha256": "1694816010456406e9ec7614db79842c384f069ee8ed92c36daf235b307e2bc5"
+        },
+        "data/cep2O.dat": {
+          "bytes": 9100,
+          "sha256": "d94ce329184fcfc6ef389010a217a6b5a957e60894ccaa35c5b5d2c8b7c226c6"
+        },
+        "data/cepF.dat": {
+          "bytes": 275400,
+          "sha256": "fdca9c74b6ccdc9d8bc412de353b0b95b68453c6f23b1ecc483273e08613a024"
+        },
+        "data/cepF1O.dat": {
+          "bytes": 11454,
+          "sha256": "eee3f92653724c74b935956c76cefff25cd53f98df8e2155b64466a52873d376"
+        },
+        "data/ident.dat": {
+          "bytes": 519761,
+          "sha256": "9467eeaff8344070f880182065ef9c92eebd1f57c1ac439a011a1b9892d9158d"
+        },
+        "data/phot.tar.gz": {
+          "bytes": 17876269,
+          "sha256": "11124dcfb337920dc0cb6510cef19340324e41b2d9fcf353475afad842356f8b"
+        },
+        "literature/READING.md": {
+          "bytes": 690,
+          "sha256": "d75f58bf295147fdec1a3991779e1dc5895c3a0130f6ca7c8ea690de559022ac"
+        },
+        "literature/Soszynski_etal_2015.pdf": {
+          "bytes": 2773371,
+          "sha256": "1fb1a68eb1ba301e45a34118090ea7e57486702f3d674862ab8d85d53094c2b0"
+        },
+        "literature/Soszynski_etal_2015.txt": {
+          "bytes": 34493,
+          "sha256": "3ab16de214ec192037a432b5194bc9771e7fe865737f98f84f4fd4889535bd1b"
+        },
+        "literature/VanderPlas_2018.pdf": {
+          "bytes": 1604655,
+          "sha256": "fe8c5ea41f02dcfdd889d9301b926863ab82eb396882b68dbdd32b68ddcea886"
+        },
+        "literature/VanderPlas_2018.txt": {
+          "bytes": 124156,
+          "sha256": "892e34b91496891b469ea2f666b7187391b0c8362970b174f13751d9dbc4664a"
+        }
+      }
+    },
+    "internal-tide-flux": {
+      "domain_sha256": "789ad58663bf57cbdde54e3afab0f52c768f17600c891cdc19e09a1f66a21d00",
+      "files": {
+        "data/boston.csv": {
+          "bytes": 291197,
+          "sha256": "85e98b044d3e7c44aa8ea6059f99f55488aaabf845be999e0d9d525e6e56bc7e"
+        },
+        "data/canal.csv": {
+          "bytes": 206749,
+          "sha256": "40b7a64e99e8f544afbfeab56e44a8df0fd27a9532a4d5e3f7e761473c354796"
+        },
+        "data/canal14.csv": {
+          "bytes": 215902,
+          "sha256": "0e929ed2c63478c376acb278ef10b7be0ff7c60b160b77c03758053e36d8020c"
+        },
+        "data/dictionary.md": {
+          "bytes": 939,
+          "sha256": "5aedb143ca8d519179d8dc4a5479feb3a37d2f9fa92a3dedd066824d0bf5c2ef"
+        },
+        "data/newport.csv": {
+          "bytes": 291205,
+          "sha256": "ecfd5f0b4ee0c7cb0e7e2054855a310148a194d1e56f27e56962a8c1a1c62b1b"
+        },
+        "literature/boesch-2019.pdf": {
+          "bytes": 5344450,
+          "sha256": "8d3cc16c504c07777947f1e0d5a1b1a89bb7690852fbe7c0d5d44296871f170c"
+        },
+        "literature/readings.md": {
+          "bytes": 883,
+          "sha256": "21ee87816e168dca7c40b3bfd6bbc5683f84683a404b2b19d2126299c00d9fd0"
+        }
+      }
+    },
+    "iod-mode-separation": {
+      "domain_sha256": "b959a2ed7d8126a56bf7ef83643dd97faa128c3d5605f470da4c53e54cad3150",
+      "files": {
+        "data/buoys.csv": {
+          "bytes": 9212323,
+          "sha256": "4a84dac051d79fe2691297c45a57e63074b20be148e91564bf61ef382922f856"
+        },
+        "data/dictionary.md": {
+          "bytes": 1370,
+          "sha256": "785d2c11cd8fad8bf0a8c3843b64e0ca688d4ea0e8b6daa3ebcaad265106ea37"
+        },
+        "data/soi_monthly.csv": {
+          "bytes": 4745,
+          "sha256": "982742c0159e7f463cfff73883c5d55c4b6032274d625bf54a6d206f8c42da7f"
+        },
+        "literature/readings.md": {
+          "bytes": 1429,
+          "sha256": "68461bb30199228fdf12f8a603ff7d5f39d87896178b2ed34f4f4d6d0a0ebf79"
+        },
+        "literature/tranchant-2019.pdf": {
+          "bytes": 9937835,
+          "sha256": "56de0547efc4dfab5ab59ece59354df2f642d16ed9e0932c3d35f1ba300aa27c"
+        },
+        "literature/webb-2021.pdf": {
+          "bytes": 11894080,
+          "sha256": "744eab99366d2413a47e5d54835acad7174803f9d61e8ecec51af810cece9c0b"
+        }
+      }
+    }
+  }
+}

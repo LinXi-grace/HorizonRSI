@@ -30,7 +30,7 @@ class BwrapEnvironment(BaseEnvironment):
         if self.network_policy.network_mode != NetworkMode.NO_NETWORK:
             raise ValueError("Diagnostic namespaces require offline operation")
         role = "verifier" if "__verifier" in self.session_id else "agent"
-        reviewed = {"arithmetic-smoke", "terminus-smoke", "iod-mode-separation", "variable-star-vetting", "mri-harmonization"}
+        reviewed = {"domain-lab", "arithmetic-smoke", "terminus-smoke", "iod-mode-separation", "variable-star-vetting", "mri-harmonization"}
         if self.environment_name not in reviewed:
             raise ValueError("No reviewed diagnostic root for this task")
         self.guest = (Path(os.environ["HORIZONRSI_GUEST_ROOTS"]) / ("terminus-smoke" if self.environment_name == "arithmetic-smoke" else self.environment_name) / role).resolve(strict=True)
