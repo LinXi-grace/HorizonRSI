@@ -1,5 +1,23 @@
 # HorizonRSI
 
+**Does prior scientific practice help an agent make better decisions on its next task?** HorizonRSI studies transfer with fixed model weights. An agent investigates a related dataset, saves work, and starts a fresh session on the target. The evaluator scores its final submission independently.
+
+[Full pilot results](results/pilot/README.md) · [研究摘要（中文）](docs/pilot.zh.md) · [Experience-transfer implementation](horizonrsi/domain_runtime.py) · [Experiment protocol](experiments/exp02_domain_experience/README.md)
+
+## Findings from the DeepSeek pilots
+
+| Experiment | Evidence | Finding |
+|---|---|---|
+| Six Terminal-Bench-Science tasks | 24 submissions across solve budgets and prior exploration | One full pass. At the same 8-hour solve limit, direct and exploration arms both scored 0/6. EEG checks fell from 46/48 to 40/48 with exploration. |
+| Sequential ECG classification | Three UCR tasks with fresh cold-start comparisons | With exploration, the agent classified 2 more ECG200 traces, 76 fewer TwoLeadECG traces and 3 more ECGFiveDays traces correctly. |
+| Fixed-workspace follow-up | Three fresh TwoLeadECG runs per condition | Mean accuracy was 99.18% with an empty handoff and 94.21% with the same saved workspace. The strongest evidence here concerns this particular handoff. |
+
+**Candidate selection.** In one repeat, the agent saved six sets of predictions. Its submission scored 1,070/1,139. The strongest saved candidate scored 1,078/1,139 in a retrospective audit. This identifies a net difference of eight correct classifications; choosing that candidate prospectively would require a selection rule that works with only training data.
+
+Rebuild every table from the published aggregate receipts with `python3 analysis/pilot_report.py`. The script runs locally without API access or dependencies. The protocols below describe the wider experimental design. The table above reports the conditions actually run.
+
+## Experiment 02
+
 **Can scientific agents acquire expertise through independent research in a narrow domain and use it on a later task with fixed model weights?** Experiment 02 provides real observations and an offline reading library, freezes the files the researcher chooses to carry, and evaluates them in a fresh Harbor session on an independent Terminal-Bench-Science target. It compares practice with time-matched reading, a cold start and an equal-total-time direct solution. The first two pilot fields are variable-star photometry and tropical ocean variability. [Experiment 02 protocol, resources and commands](experiments/exp02_domain_experience/README.md) · [English runtime guide](experiments/exp02_domain_experience/runtime.md)
 
 ## Experiment 01
@@ -12,9 +30,9 @@ The project uses Terminal-Bench-Science (TBS) tasks, Harbor's task lifecycle and
 
 The reference deployment uses an x86-64 Linux CPU environment. The six workflows can run on a CPU host. Keep API credentials in the host environment and use a private directory for paid trial outputs. [Reference server deployment](docs/reference-server.md)
 
-## Verified on the reference server
+## Initial harness validation
 
-All six candidates passed twice from measured inputs in Linux CPU screening; every NOP scored zero. The three pilots subsequently passed the complete Harbor lifecycle on this server with a diagnostic Bubblewrap backend. A real Terminus-2 connection to a local scripted service, timeout collection and analysis rendering also passed. Full Docker-equivalent memory enforcement on this host remains unresolved. All results to date cost zero in model API fees. [Screening and all failures](docs/task_screening.md) · [Server harness receipts](results/harness/linux.json) · [Separate OCI check](docs/server_oci.md)
+All six candidates passed twice from measured inputs in Linux CPU screening; every NOP scored zero. The three pilots subsequently passed the complete Harbor lifecycle on this server with a diagnostic Bubblewrap backend. A real Terminus-2 connection to a local scripted service, timeout collection and analysis rendering also passed. Full Docker-equivalent memory enforcement on this host remains unresolved. These initial harness checks incurred no model API fees. [Screening and all failures](docs/task_screening.md) · [Server harness receipts](results/harness/linux.json) · [Separate OCI check](docs/server_oci.md)
 
 ## Install
 

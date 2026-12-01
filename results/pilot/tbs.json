@@ -1,0 +1,218 @@
+[
+  {
+    "task": "clinical-metadata-recovery",
+    "practice_hours": 0,
+    "solve_hours": 2,
+    "reward": 0.0,
+    "passed": 2,
+    "failed": 2,
+    "trial": "hz-90286942e26f49f5b1"
+  },
+  {
+    "task": "clinical-metadata-recovery",
+    "practice_hours": 0,
+    "solve_hours": 4,
+    "reward": 1.0,
+    "passed": 4,
+    "failed": 0,
+    "trial": "hz-e74eb72719df484284"
+  },
+  {
+    "task": "clinical-metadata-recovery",
+    "practice_hours": 0,
+    "solve_hours": 8,
+    "reward": 0.0,
+    "passed": 2,
+    "failed": 2,
+    "trial": "hz-aed96d12fe954fcfa5"
+  },
+  {
+    "task": "clinical-metadata-recovery",
+    "practice_hours": 4,
+    "solve_hours": 8,
+    "reward": 0.0,
+    "passed": 2,
+    "failed": 2,
+    "trial": "hz-8df3c3ec30244b1ca8"
+  },
+  {
+    "task": "eeg-erp-recovery",
+    "practice_hours": 0,
+    "solve_hours": 2,
+    "reward": 0.0,
+    "passed": 45,
+    "failed": 3,
+    "trial": "hz-ede4229ce9764cf3bf"
+  },
+  {
+    "task": "eeg-erp-recovery",
+    "practice_hours": 0,
+    "solve_hours": 4,
+    "reward": 0.0,
+    "passed": 45,
+    "failed": 3,
+    "trial": "hz-7f5b540b29574af9bb"
+  },
+  {
+    "task": "eeg-erp-recovery",
+    "practice_hours": 0,
+    "solve_hours": 8,
+    "reward": 0.0,
+    "passed": 46,
+    "failed": 2,
+    "trial": "hz-f8a6ace9469841119d"
+  },
+  {
+    "task": "eeg-erp-recovery",
+    "practice_hours": 4,
+    "solve_hours": 8,
+    "reward": 0.0,
+    "passed": 40,
+    "failed": 8,
+    "trial": "hz-7a9c2f6efaaf4db3a9"
+  },
+  {
+    "task": "internal-tide-flux",
+    "practice_hours": 0,
+    "solve_hours": 2,
+    "reward": 0.0,
+    "passed": 8,
+    "failed": 1,
+    "trial": "hz-8eb233ab1c8c416fb6"
+  },
+  {
+    "task": "internal-tide-flux",
+    "practice_hours": 0,
+    "solve_hours": 4,
+    "reward": 0.0,
+    "passed": 8,
+    "failed": 1,
+    "trial": "hz-d1b4b903fee6480e9f"
+  },
+  {
+    "task": "internal-tide-flux",
+    "practice_hours": 0,
+    "solve_hours": 8,
+    "reward": 0.0,
+    "passed": 8,
+    "failed": 1,
+    "trial": "hz-d5fb4322815b4c9e93"
+  },
+  {
+    "task": "internal-tide-flux",
+    "practice_hours": 4,
+    "solve_hours": 8,
+    "reward": 0.0,
+    "passed": 8,
+    "failed": 1,
+    "trial": "hz-07ec6e410a0f4ce392"
+  },
+  {
+    "task": "iod-mode-separation",
+    "practice_hours": 0,
+    "solve_hours": 2,
+    "reward": 0.0,
+    "passed": 5,
+    "failed": 4,
+    "trial": "hz-3e356c32ed1945bb85"
+  },
+  {
+    "task": "iod-mode-separation",
+    "practice_hours": 0,
+    "solve_hours": 4,
+    "reward": 0.0,
+    "passed": 5,
+    "failed": 4,
+    "trial": "hz-260b63d184cf434186"
+  },
+  {
+    "task": "iod-mode-separation",
+    "practice_hours": 0,
+    "solve_hours": 8,
+    "reward": 0.0,
+    "passed": 5,
+    "failed": 4,
+    "trial": "hz-ce46533c33e245acae"
+  },
+  {
+    "task": "iod-mode-separation",
+    "practice_hours": 4,
+    "solve_hours": 8,
+    "reward": 0.0,
+    "passed": 5,
+    "failed": 4,
+    "trial": "hz-1b5f866941e5406081"
+  },
+  {
+    "task": "mri-harmonization",
+    "practice_hours": 0,
+    "solve_hours": 2,
+    "reward": 0.0,
+    "passed": 4,
+    "failed": 4,
+    "trial": "hz-3609c0af736a42a8a8"
+  },
+  {
+    "task": "mri-harmonization",
+    "practice_hours": 0,
+    "solve_hours": 4,
+    "reward": 0.0,
+    "passed": 6,
+    "failed": 2,
+    "trial": "hz-c54f69933a874b3897"
+  },
+  {
+    "task": "mri-harmonization",
+    "practice_hours": 0,
+    "solve_hours": 8,
+    "reward": 0.0,
+    "passed": 6,
+    "failed": 2,
+    "trial": "hz-15af8c7e940043b198"
+  },
+  {
+    "task": "mri-harmonization",
+    "practice_hours": 4,
+    "solve_hours": 8,
+    "reward": 0.0,
+    "passed": 6,
+    "failed": 2,
+    "trial": "hz-8b29060abf094094b0"
+  },
+  {
+    "task": "variable-star-vetting",
+    "practice_hours": 0,
+    "solve_hours": 2,
+    "reward": 0.0,
+    "passed": 4,
+    "failed": 2,
+    "trial": "hz-3e962a76fd0a4864a6"
+  },
+  {
+    "task": "variable-star-vetting",
+    "practice_hours": 0,
+    "solve_hours": 4,
+    "reward": 0.0,
+    "passed": 4,
+    "failed": 2,
+    "trial": "hz-e1384db6b4614179a6"
+  },
+  {
+    "task": "variable-star-vetting",
+    "practice_hours": 0,
+    "solve_hours": 8,
+    "reward": 0.0,
+    "passed": 4,
+    "failed": 2,
+    "trial": "hz-206f5323591f4e2ea3"
+  },
+  {
+    "task": "variable-star-vetting",
+    "practice_hours": 4,
+    "solve_hours": 8,
+    "reward": 0.0,
+    "passed": 4,
+    "failed": 2,
+    "trial": "hz-4c9aca6fe6224dc0a3"
+  }
+]

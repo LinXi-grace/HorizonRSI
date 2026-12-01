@@ -1,0 +1,132 @@
+{
+  "runs": [
+    {
+      "task": "ECG200",
+      "condition": "chain",
+      "correct": 90,
+      "total": 100
+    },
+    {
+      "task": "ECGFiveDays",
+      "condition": "chain",
+      "correct": 856,
+      "total": 861
+    },
+    {
+      "task": "TwoLeadECG",
+      "condition": "chain",
+      "correct": 1037,
+      "total": 1139
+    },
+    {
+      "task": "ECG200",
+      "condition": "cold",
+      "correct": 88,
+      "total": 100
+    },
+    {
+      "task": "ECGFiveDays",
+      "condition": "cold",
+      "correct": 853,
+      "total": 861
+    },
+    {
+      "task": "TwoLeadECG",
+      "condition": "cold",
+      "correct": 1113,
+      "total": 1139
+    },
+    {
+      "task": "TwoLeadECG",
+      "condition": "empty-1",
+      "correct": 1135,
+      "total": 1139
+    },
+    {
+      "task": "TwoLeadECG",
+      "condition": "empty-2",
+      "correct": 1119,
+      "total": 1139
+    },
+    {
+      "task": "TwoLeadECG",
+      "condition": "empty-3",
+      "correct": 1135,
+      "total": 1139
+    },
+    {
+      "task": "TwoLeadECG",
+      "condition": "experience-1",
+      "correct": 1117,
+      "total": 1139
+    },
+    {
+      "task": "TwoLeadECG",
+      "condition": "experience-2",
+      "correct": 1032,
+      "total": 1139
+    },
+    {
+      "task": "TwoLeadECG",
+      "condition": "experience-3",
+      "correct": 1070,
+      "total": 1139
+    }
+  ],
+  "datasets": {
+    "ECG5000": {
+      "train": 500,
+      "test": 4500,
+      "length": 140,
+      "sha256": "41f6de20ac895e9ce31753860995518951f1ed42a405d0e51c909d27e3b3c5a4",
+      "euclidean_1nn": 0.9248888888888889
+    },
+    "ECG200": {
+      "train": 100,
+      "test": 100,
+      "length": 96,
+      "sha256": "755937ea37849346ea20033666b19d17345bb039971e8fa33458b16b62c09380",
+      "euclidean_1nn": 0.88
+    },
+    "TwoLeadECG": {
+      "train": 23,
+      "test": 1139,
+      "length": 82,
+      "sha256": "f747b239fdc4f2657546ad2789290029c219b06fe0b58059a83c004a16f3d9a8",
+      "euclidean_1nn": 0.7471466198419666
+    },
+    "ECGFiveDays": {
+      "train": 23,
+      "test": 861,
+      "length": 136,
+      "sha256": "11457a2d590711598eac1a0ab5c58d43c5e3c5c2c86521809d69f7c0b6b3edd1",
+      "euclidean_1nn": 0.7967479674796748
+    }
+  },
+  "candidate_audit": {
+    "std_log": {
+      "correct": 1073,
+      "matches_submission": false
+    },
+    "std_ridge": {
+      "correct": 1078,
+      "matches_submission": false
+    },
+    "std_lda": {
+      "correct": 1073,
+      "matches_submission": false
+    },
+    "rob_lda": {
+      "correct": 1070,
+      "matches_submission": true
+    },
+    "rob_ridge": {
+      "correct": 1070,
+      "matches_submission": true
+    },
+    "ensemble": {
+      "correct": 1072,
+      "matches_submission": false
+    }
+  }
+}
