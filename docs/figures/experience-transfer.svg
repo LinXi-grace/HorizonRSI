@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="520" viewBox="0 0 1060 520" role="img" aria-labelledby="title desc">
+<title id="title">Domain practice and transfer to an independent scientific task</title>
+<desc id="desc">Panel A compares a fresh solve session receiving the agent’s frozen files with a fresh session receiving an empty folder. Both receive the same new task and time limit. Panel B follows one pair of ECG200 submissions. Of 100 test heartbeats, both classify 87 correctly, only the practice run classifies three correctly, only the cold start classifies one correctly, and both miss nine.</desc>
+<defs><marker id="head" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#52746e" stroke-width="1.8" stroke-linejoin="round"/></marker></defs>
+<rect width="1060" height="520" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="30" y="22" width="27" height="27" rx="5" fill="#172d32" stroke="none" stroke-width="1.5"/>
+<text x="43.5" y="42" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">A</text>
+<text x="70" y="45" font-size="27" font-weight="600" fill="#172d32" >How experience enters the next study</text>
+<text x="34" y="94" font-size="20" font-weight="700" fill="#172d32" >Domain practice</text>
+<text x="351" y="94" font-size="20" font-weight="700" fill="#172d32" >Session boundary</text>
+<text x="596" y="94" font-size="20" font-weight="700" fill="#172d32" >Independent task</text>
+<text x="881" y="94" font-size="20" font-weight="700" fill="#172d32" >Evaluation</text>
+<rect x="34" y="115" width="270" height="95" rx="8" fill="#f0f6f3" stroke="none" stroke-width="1.5"/>
+<text x="49" y="142" font-size="17" font-weight="600" fill="#172d32" >Read and pose a question</text>
+<text x="49" y="170" font-size="17" font-weight="600" fill="#172d32" >Run an experiment</text>
+<text x="49" y="198" font-size="17" font-weight="600" fill="#172d32" >Inspect the evidence</text>
+<path d="M 229 193 H 277 V 135 H 266" fill="none" stroke="#52746e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head)"/>
+<path d="M 305 146 H 340" fill="none" stroke="#52746e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head)"/>
+<rect x="354" y="129" width="26" height="30" rx="2" fill="#ffffff" stroke="#698880" stroke-width="1.5"/>
+<rect x="351" y="132" width="26" height="30" rx="2" fill="#eff5f0" stroke="#698880" stroke-width="1.5"/>
+<path d="M 357 140 h 15" fill="none" stroke="#678175" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 357 146 h 10" fill="none" stroke="#678175" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 357 152 h 13" fill="none" stroke="#678175" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="390" y="143" font-size="17" font-weight="700" fill="#116d65" >Frozen handoff</text>
+<text x="390" y="165" font-size="15" font-weight="400" fill="#41585a" >Notes, code, models</text>
+<rect x="354" y="200" width="26" height="30" rx="2" fill="#ffffff" stroke="#698880" stroke-width="1.5"/>
+<rect x="351" y="203" width="26" height="30" rx="2" fill="#ffffff" stroke="#698880" stroke-width="1.5"/>
+<text x="390" y="222" font-size="17" font-weight="700" fill="#172d32" >Empty handoff</text>
+<path d="M 545 146 H 583" fill="none" stroke="#52746e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head)"/>
+<path d="M 545 216 H 583" fill="none" stroke="#52746e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head)"/>
+<rect x="596" y="124" width="200" height="43" rx="5" fill="#e7f1eb" stroke="none" stroke-width="1.5"/>
+<rect x="596" y="194" width="200" height="43" rx="5" fill="#f0f3f2" stroke="none" stroke-width="1.5"/>
+<text x="696" y="151" font-size="17" font-weight="600" fill="#172d32" text-anchor="middle">Fresh solve session</text>
+<text x="696" y="221" font-size="17" font-weight="600" fill="#172d32" text-anchor="middle">Fresh solve session</text>
+<path d="M 799 146 H 830 V 216 H 799" fill="none" stroke="#52746e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 830 181 H 863" fill="none" stroke="#52746e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#head)"/>
+<text x="878" y="175" font-size="17" font-weight="600" fill="#172d32" >Score both</text>
+<text x="878" y="199" font-size="17" font-weight="600" fill="#172d32" >submissions</text>
+<text x="34" y="254" font-size="15" font-weight="400" fill="#41585a" >Related data and reading</text>
+<text x="596" y="254" font-size="15" font-weight="400" fill="#41585a" >Same task, tools, and solve time</text>
+<path d="M 30 275 H 1030" fill="none" stroke="#c1d1cd" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="30" y="295" width="27" height="27" rx="5" fill="#172d32" stroke="none" stroke-width="1.5"/>
+<text x="43.5" y="315" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">B</text>
+<text x="70" y="318" font-size="27" font-weight="600" fill="#172d32" >One handoff, followed across two heartbeat datasets</text>
+<path d="M 46 350 V 432" fill="none" stroke="#c1d1cd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="46" cy="351" r="4.8" fill="#116d65"/>
+<circle cx="46" cy="423" r="4.8" fill="#116d65"/>
+<text x="63" y="357" font-size="17" font-weight="700" fill="#116d65" >ECG5000  ·  Practice</text>
+<text x="63" y="383" font-size="17" font-weight="400" fill="#172d32" >Saved a standardized softmax model</text>
+<text x="63" y="405" font-size="17" font-weight="400" fill="#172d32" >and comparisons with alternatives.</text>
+<text x="63" y="429" font-size="17" font-weight="700" fill="#116d65" >ECG200  ·  New task</text>
+<text x="63" y="455" font-size="17" font-weight="400" fill="#172d32" >Read the log, rechecked the methods,</text>
+<text x="63" y="477" font-size="17" font-weight="400" fill="#172d32" >and chose three neighbors on raw traces.</text>
+<path d="M 485 339 V 489" fill="none" stroke="#c1d1cd" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="510" y="357" font-size="18" font-weight="700" fill="#172d32" >ECG200  ·  100 held-out heartbeats</text>
+<circle cx="516" cy="374" r="4.5" fill="#9fb9b3"/>
+<circle cx="529" cy="374" r="4.5" fill="#9fb9b3"/>
+<circle cx="542" cy="374" r="4.5" fill="#9fb9b3"/>
+<circle cx="555" cy="374" r="4.5" fill="#9fb9b3"/>
+<circle cx="568" cy="374" r="4.5" fill="#9fb9b3"/>
+<circle cx="581" cy="374" r="4.5" fill="#9fb9b3"/>
+<circle cx="594" cy="374" r="4.5" fill="#9fb9b3"/>
+<circle cx="607" cy="374" r="4.5" fill="#9fb9b3"/>
+<circle cx="620" cy="374" r="4.5" fill="#9fb9b3"/>
+<circle cx="633" cy="374" r="4.5" fill="#9fb9b3"/>
+<circle cx="516" cy="387" r="4.5" fill="#9fb9b3"/>
+<circle cx="529" cy="387" r="4.5" fill="#9fb9b3"/>
+<circle cx="542" cy="387" r="4.5" fill="#9fb9b3"/>
+<circle cx="555" cy="387" r="4.5" fill="#9fb9b3"/>
+<circle cx="568" cy="387" r="4.5" fill="#9fb9b3"/>
+<circle cx="581" cy="387" r="4.5" fill="#9fb9b3"/>
+<circle cx="594" cy="387" r="4.5" fill="#9fb9b3"/>
+<circle cx="607" cy="387" r="4.5" fill="#9fb9b3"/>
+<circle cx="620" cy="387" r="4.5" fill="#9fb9b3"/>
+<circle cx="633" cy="387" r="4.5" fill="#9fb9b3"/>
+<circle cx="516" cy="400" r="4.5" fill="#9fb9b3"/>
+<circle cx="529" cy="400" r="4.5" fill="#9fb9b3"/>
+<circle cx="542" cy="400" r="4.5" fill="#9fb9b3"/>
+<circle cx="555" cy="400" r="4.5" fill="#9fb9b3"/>
+<circle cx="568" cy="400" r="4.5" fill="#9fb9b3"/>
+<circle cx="581" cy="400" r="4.5" fill="#9fb9b3"/>
+<circle cx="594" cy="400" r="4.5" fill="#9fb9b3"/>
+<circle cx="607" cy="400" r="4.5" fill="#9fb9b3"/>
+<circle cx="620" cy="400" r="4.5" fill="#9fb9b3"/>
+<circle cx="633" cy="400" r="4.5" fill="#9fb9b3"/>
+<circle cx="516" cy="413" r="4.5" fill="#9fb9b3"/>
+<circle cx="529" cy="413" r="4.5" fill="#9fb9b3"/>
+<circle cx="542" cy="413" r="4.5" fill="#9fb9b3"/>
+<circle cx="555" cy="413" r="4.5" fill="#9fb9b3"/>
+<circle cx="568" cy="413" r="4.5" fill="#9fb9b3"/>
+<circle cx="581" cy="413" r="4.5" fill="#9fb9b3"/>
+<circle cx="594" cy="413" r="4.5" fill="#9fb9b3"/>
+<circle cx="607" cy="413" r="4.5" fill="#9fb9b3"/>
+<circle cx="620" cy="413" r="4.5" fill="#9fb9b3"/>
+<circle cx="633" cy="413" r="4.5" fill="#9fb9b3"/>
+<circle cx="516" cy="426" r="4.5" fill="#9fb9b3"/>
+<circle cx="529" cy="426" r="4.5" fill="#9fb9b3"/>
+<circle cx="542" cy="426" r="4.5" fill="#9fb9b3"/>
+<circle cx="555" cy="426" r="4.5" fill="#9fb9b3"/>
+<circle cx="568" cy="426" r="4.5" fill="#9fb9b3"/>
+<circle cx="581" cy="426" r="4.5" fill="#9fb9b3"/>
+<circle cx="594" cy="426" r="4.5" fill="#9fb9b3"/>
+<circle cx="607" cy="426" r="4.5" fill="#9fb9b3"/>
+<circle cx="620" cy="426" r="4.5" fill="#9fb9b3"/>
+<circle cx="633" cy="426" r="4.5" fill="#9fb9b3"/>
+<circle cx="516" cy="439" r="4.5" fill="#9fb9b3"/>
+<circle cx="529" cy="439" r="4.5" fill="#9fb9b3"/>
+<circle cx="542" cy="439" r="4.5" fill="#9fb9b3"/>
+<circle cx="555" cy="439" r="4.5" fill="#9fb9b3"/>
+<circle cx="568" cy="439" r="4.5" fill="#9fb9b3"/>
+<circle cx="581" cy="439" r="4.5" fill="#9fb9b3"/>
+<circle cx="594" cy="439" r="4.5" fill="#9fb9b3"/>
+<circle cx="607" cy="439" r="4.5" fill="#9fb9b3"/>
+<circle cx="620" cy="439" r="4.5" fill="#9fb9b3"/>
+<circle cx="633" cy="439" r="4.5" fill="#9fb9b3"/>
+<circle cx="516" cy="452" r="4.5" fill="#9fb9b3"/>
+<circle cx="529" cy="452" r="4.5" fill="#9fb9b3"/>
+<circle cx="542" cy="452" r="4.5" fill="#9fb9b3"/>
+<circle cx="555" cy="452" r="4.5" fill="#9fb9b3"/>
+<circle cx="568" cy="452" r="4.5" fill="#9fb9b3"/>
+<circle cx="581" cy="452" r="4.5" fill="#9fb9b3"/>
+<circle cx="594" cy="452" r="4.5" fill="#9fb9b3"/>
+<circle cx="607" cy="452" r="4.5" fill="#9fb9b3"/>
+<circle cx="620" cy="452" r="4.5" fill="#9fb9b3"/>
+<circle cx="633" cy="452" r="4.5" fill="#9fb9b3"/>
+<circle cx="516" cy="465" r="4.5" fill="#9fb9b3"/>
+<circle cx="529" cy="465" r="4.5" fill="#9fb9b3"/>
+<circle cx="542" cy="465" r="4.5" fill="#9fb9b3"/>
+<circle cx="555" cy="465" r="4.5" fill="#9fb9b3"/>
+<circle cx="568" cy="465" r="4.5" fill="#9fb9b3"/>
+<circle cx="581" cy="465" r="4.5" fill="#9fb9b3"/>
+<circle cx="594" cy="465" r="4.5" fill="#9fb9b3"/>
+<circle cx="607" cy="465" r="4.5" fill="#9fb9b3"/>
+<circle cx="620" cy="465" r="4.5" fill="#9fb9b3"/>
+<circle cx="633" cy="465" r="4.5" fill="#9fb9b3"/>
+<circle cx="516" cy="478" r="4.5" fill="#9fb9b3"/>
+<circle cx="529" cy="478" r="4.5" fill="#9fb9b3"/>
+<circle cx="542" cy="478" r="4.5" fill="#9fb9b3"/>
+<circle cx="555" cy="478" r="4.5" fill="#9fb9b3"/>
+<circle cx="568" cy="478" r="4.5" fill="#9fb9b3"/>
+<circle cx="581" cy="478" r="4.5" fill="#9fb9b3"/>
+<circle cx="594" cy="478" r="4.5" fill="#9fb9b3"/>
+<rect x="602.3" y="473.3" width="9.4" height="9.4" rx="0.6" fill="#116d65"/>
+<rect x="615.3" y="473.3" width="9.4" height="9.4" rx="0.6" fill="#116d65"/>
+<rect x="628.3" y="473.3" width="9.4" height="9.4" rx="0.6" fill="#116d65"/>
+<path d="M516 484.6l6.1 6.4 -6.1 6.4 -6.1 -6.4z" fill="#9a5629"/>
+<circle cx="529" cy="491" r="4.1" fill="white" stroke="#677873" stroke-width="1.5"/>
+<circle cx="542" cy="491" r="4.1" fill="white" stroke="#677873" stroke-width="1.5"/>
+<circle cx="555" cy="491" r="4.1" fill="white" stroke="#677873" stroke-width="1.5"/>
+<circle cx="568" cy="491" r="4.1" fill="white" stroke="#677873" stroke-width="1.5"/>
+<circle cx="581" cy="491" r="4.1" fill="white" stroke="#677873" stroke-width="1.5"/>
+<circle cx="594" cy="491" r="4.1" fill="white" stroke="#677873" stroke-width="1.5"/>
+<circle cx="607" cy="491" r="4.1" fill="white" stroke="#677873" stroke-width="1.5"/>
+<circle cx="620" cy="491" r="4.1" fill="white" stroke="#677873" stroke-width="1.5"/>
+<circle cx="633" cy="491" r="4.1" fill="white" stroke="#677873" stroke-width="1.5"/>
+<circle cx="693" cy="383" r="4.5" fill="#9fb9b3"/>
+<text x="710" y="388" font-size="17" font-weight="400" fill="#172d32" >Correct in both runs</text>
+<text x="1007" y="388" font-size="18" font-weight="700" fill="#172d32" text-anchor="end">87</text>
+<rect x="688.3" y="408.3" width="9.4" height="9.4" rx="0.6" fill="#116d65"/>
+<text x="710" y="418" font-size="17" font-weight="400" fill="#172d32" >Correct only with practice</text>
+<text x="1007" y="418" font-size="18" font-weight="700" fill="#172d32" text-anchor="end">3</text>
+<path d="M693 436.6l6.1 6.4 -6.1 6.4 -6.1 -6.4z" fill="#9a5629"/>
+<text x="710" y="448" font-size="17" font-weight="400" fill="#172d32" >Correct only in cold start</text>
+<text x="1007" y="448" font-size="18" font-weight="700" fill="#172d32" text-anchor="end">1</text>
+<circle cx="693" cy="473" r="4.1" fill="white" stroke="#677873" stroke-width="1.5"/>
+<text x="710" y="478" font-size="17" font-weight="400" fill="#172d32" >Missed by both</text>
+<text x="1007" y="478" font-size="18" font-weight="700" fill="#172d32" text-anchor="end">9</text>
+</g></svg>
