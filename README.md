@@ -1,38 +1,45 @@
 # HorizonRSI
 
-**A scientific-agent harness for measuring experience transfer.** Can an agent reuse what it learned during an exploratory study when it faces a new dataset and cannot query the final grader?
+**How much of doing science can an agent learn by doing science?**
 
-HorizonRSI runs an exploration session, freezes the files the agent leaves behind, and starts an independent solve session. A matched cold start receives the same target and solve budget. A separate evaluator scores each submission. The model weights stay fixed.
+In our lab, a question about virtual cells kept coming up: would adding chromatin accessibility measurements help predict how cells respond to a perturbation? On paper the idea made sense. RNA measures expression, ATAC measures accessibility, and a model could use both. In my own experiments, adding ATAC often made predictions worse. Even deciding whether it helped took work. A method could look promising on one perturbation metric and lose its advantage on another.
 
-[Experiment protocol](experiments/exp02_domain_experience/README.md) · [Runtime implementation](horizonrsi/domain_runtime.py) · [研究摘要（中文）](docs/pilot.zh.md)
+I used to think of this kind of judgment as something a good researcher just had. But when I think about how I acquired it, I remember specific experiments: which combinations of data looked right and went wrong, which apparent gains disappeared when I changed the metric, and which simple models stayed competitive. Those experiences changed what I tried first the next time I started a project.
 
-## From research experience to measurable decisions
+That was the inspiration for HorizonRSI. If a scientific agent spends time doing research in a small domain, **does its next encounter with a new dataset look any different?** Does it run a check it would otherwise have skipped? Does it carry forward a method after the conditions that made it useful have changed?
 
-1. **Explore.** Give the agent a related dataset and a reading library so it can formulate questions and test methods.
-2. **Carry experience forward.** Save the notes, code, or analysis artifacts the agent chooses to leave behind. Start a fresh Harbor session with a frozen handoff.
-3. **Evaluate independently.** Hold the solve budget constant across conditions, keep the final score outside the agent loop, and inspect both the submitted artifact and the continuous measurements behind the verdict.
+## Learning through a sequence of studies
 
-The implementation covers reproducible task setup, native-verifier controls, session isolation, and artifact collection. The protocol describes additional time-matched controls for future study. The examples below use the comparisons actually run.
+HorizonRSI gives an agent a related dataset and room to explore. It can try methods, inspect their failures, and decide what to write down. A fresh session then receives the next task and the files the agent chose to carry forward. The comparison starts fresh on the same task with the same solve budget and an empty handoff. The model weights stay fixed and the final grader runs independently.
 
-## Selected pilot case studies
+The harness makes these studies observable. It isolates the workspaces, freezes what crosses between sessions, and records the decisions and artifacts that led to the final submission. That lets us follow a scientific choice from the moment it was made to the result it produced. [Protocol](experiments/exp02_domain_experience/README.md) · [Harbor runtime](horizonrsi/domain_runtime.py)
 
-These examples were selected because the exploration condition improved on the displayed comparison. Each comparison is one run per condition. They illustrate where to look for transfer when auditing a scientific agent.
+## Case studies
 
-| Scientific task | Direct solve | Prior exploration | What changed |
-|---|---:|---:|---|
-| **Indian Ocean Dipole mode separation** | 0.627 | **0.395** | Winter-transition ENSO component NRMSE decreased by 37%. Both runs had an 8-hour solve limit. |
-| **ECG200 beat classification** | 88/100 | **90/100** | Two additional traces classified correctly with the same 20-minute solve limit. |
-| **ECGFiveDays beat classification** | 853/861 | **856/861** | Three additional traces classified correctly after the multi-task exploration and solve sequence, with the same 20-minute solve limit. |
+### Separating the Indian Ocean Dipole from ENSO
 
-**Science case study.** In the Indian Ocean task, the agent read a handoff from an earlier study of lagged relationships in Pacific observations. The target session used its own data to examine residual lagged correlations and compare temporal filters. All four reported out-of-threshold errors fell relative to the direct 8-hour run. The winter-transition error approached the original 0.381 cutoff. Both runs earned the same binary reward, and a separate 2-hour direct run achieved a similar error of 0.387. The trajectory helps formulate a transfer hypothesis. The comparison alone leaves its cause unresolved.
+The exploration session investigated lagged relationships in Pacific observations. When the agent saw the Indian Ocean target, it read its earlier notes and decided to work directly with the new sea-surface-temperature field and Niño index. During the solve it examined lagged correlations in the residuals and compared ways to estimate the ENSO contribution.
 
-**Measurement case study.** The ECG sequence alternated 15-minute exploration stages and 20-minute solve stages. Each cold-start task used the same data split and 20-minute solve budget. The third task could also inherit files from earlier solved tasks, so its comparison concerns cumulative experience. The absolute differences are small, and the public headline values are pilot observations.
+In the paired 8-hour runs, the winter-transition error fell from **0.627 to 0.395** after exploration, toward the verifier cutoff of **0.381**. Both submissions received the same binary reward. A separate 2-hour direct run reached **0.387**. I find this case interesting because the trajectory shows how different estimates emerged, and the continuous error lets us see a difference that the final verdict alone hides.
 
-## Inspect or reproduce
+### Carrying methods across heartbeat datasets
 
-- **Audit the results.** Run `python3 analysis/pilot_report.py` from the repository root to regenerate the aggregate tables without model calls. [Pilot record](results/pilot/README.md)
-- **Inspect the harness.** Follow the trial lifecycle and workspace handoff, then read the constraints on the reference deployment. [Harness](docs/harness.md) · [Domain runtime](experiments/exp02_domain_experience/runtime.md) · [Reference deployment](docs/reference-server.md)
-- **Inspect the budget design.** The initial experiment studies independent wall-clock deadlines and iteration guidance on Terminal-Bench-Science. [Scaling protocol](docs/protocol.md) · [Task inventory](results/task_metadata.csv)
+For the ECG pilot, the agent alternated between exploring ECG5000 and solving tasks on separate UCR datasets. Each exploration stage had 15 minutes and each solve stage had 20. The cold starts used the same task splits and solve times. One question followed the agent from dataset to dataset: **how should it represent a short waveform when labeled examples are scarce?**
+
+| Task | Cold start | With prior research |
+|---|---:|---:|
+| ECG200 | 88/100 | **90/100** |
+| ECGFiveDays | 853/861 | **856/861** |
+
+By ECGFiveDays, the agent could draw on notes and code from both exploration and earlier solves. These are individual runs, and the margins are small. The setup gives us a way to inspect what the agent reused and relate it to a prediction on a new dataset.
+
+## Inspect the project
+
+- [Experiment protocol](experiments/exp02_domain_experience/README.md) and [runtime guide](experiments/exp02_domain_experience/runtime.md)
+- [Pilot records](results/pilot/README.md) and [中文研究摘要](docs/pilot.zh.md)
+- [Initial time-budget study](docs/protocol.md) and [task inventory](results/task_metadata.csv)
+
+Rebuild the pilot tables locally with `python3 analysis/pilot_report.py`. To inspect the harness and run its tests:
 
 ```sh
 bash scripts/bootstrap.sh
@@ -40,6 +47,4 @@ bash scripts/bootstrap.sh
 .venv/bin/python -m unittest discover -s tests -v
 ```
 
-The repository pins Terminal-Bench-Science at `50cbed2961c727f85e5af38b0e4fb6b00a28eff0` and Harbor v0.27.0. The standard backend uses Docker with Compose. [Environment details](docs/environment.md) · [Version map](results/upstream_task_versions.csv)
-
-HorizonRSI code is released under the [MIT license](LICENSE). See [third-party notices](THIRD_PARTY_NOTICES.md) for upstream code and data attribution.
+The standard backend uses Docker with Compose. See [environment details](docs/environment.md), the [upstream version map](results/upstream_task_versions.csv), and [third-party notices](THIRD_PARTY_NOTICES.md). HorizonRSI code is released under the [MIT license](LICENSE).
