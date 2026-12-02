@@ -37,7 +37,7 @@ Later in the sequence, on ECGFiveDays, both sessions found a method that classif
 
 Each exploration stage had a 15-minute limit and each solve had 20 minutes. By ECGFiveDays the handoff contained work from earlier solves as well as practice on ECG5000. These are individual paired runs. [Decision records and paired counts](results/pilot/case-records.md) · [All pilot runs and repeats](results/pilot/README.md)
 
-### What does a binary scientific verifier miss?
+### The pacific buoy observations
 
 In a second domain, the agent used Pacific buoy observations to investigate whether wind anomalies precede changes in sea-surface temperature. Its next task was to separate the Indian Ocean Dipole from the influence of El Niño–Southern Oscillation in a synthetic temperature record. The agent read its Pacific report, then estimated the lagged relationship anew on the Indian Ocean data.
 
